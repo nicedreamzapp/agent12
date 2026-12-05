@@ -120,7 +120,7 @@ TEMPLATE = """<!doctype html>
   <div class="foot">
     <p><b>Launching an open model?</b> If you share weights or configs with launch partners ahead of time, we'd
     be glad to have tested Mac and Windows builds ready the hour you go public. Reach Matt Macosko at
-    <a href="mailto:matt@ineedhemp.com">matt@ineedhemp.com</a> or on Hugging Face at
+    <a href="mailto:info@nicedreamzwholesale.com">info@nicedreamzwholesale.com</a> or on Hugging Face at
     <a href="https://huggingface.co/{user}">huggingface.co/{user}</a>.</p>
     <p style="margin-top:1rem;"><a href="../">Back to the Agent-12 leaderboard</a>. Numbers pulled live from
     Hugging Face and GitHub on {today}.</p>
