@@ -114,6 +114,19 @@
    "results_glob": null
   },
   {
+   "id": "business",
+   "title": "Business race: running a small shop",
+   "measures": "36 jobs from a real small business against a mock shop: inbox with scams, orders, invoices, shipping, suppliers, photos of paperwork, customer writing. Code-graded end states plus a blind judge for writing.",
+   "metrics": [
+    "accuracy",
+    "wall_s",
+    "peak_ram_gb"
+   ],
+   "status": "live",
+   "how": "cd suites/business && python race.py --model-path <mlx model> --name NAME-r2 --suite biz2",
+   "results_glob": null
+  },
+  {
    "id": "vision-describe",
    "title": "Vision: describe a photo",
    "measures": "One fixed set of photos, one fixed prompt. Is the description right, and does it name what matters rather than everything.",

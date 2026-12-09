@@ -1,0 +1,305 @@
+{
+ "daisyrose": {
+  "final_pct": 96.88,
+  "taste_judge_avg": 5.83,
+  "jobs": {
+   "biz_invoice_coupon": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_invoice_expired": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_email_status": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_sms_tracking": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_stock_check": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_reorder_budget": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_site_fix": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_seo_meta": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_complete_delivered": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_label_lookup": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_inbox_triage": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_warranty_reply": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_storyforge_manifest": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_packing_slip": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_woo_order": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_parts_shelf": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_ship_label": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "taste_ad_copy": {
+    "code": 1.0,
+    "judge": 6.0,
+    "final": 0.8,
+    "why": [
+     "The headlines take somewhat different angles (sale, discount, flagship status) and the primary text clearly covers the offer and deadline, but the wording is generic and no headline mentions the deadline.",
+     "Clear offer, code, and deadline, and the 'flagship' headline adds a second angle, but 'Celebrate with' is generic and the first two headlines are plain labels that say about the same thing."
+    ]
+   },
+   "taste_customer_reply": {
+    "code": 1.0,
+    "judge": 7.0,
+    "final": 0.85,
+    "why": [
+     "Warm, short and free of blame, with a clear cooling tip and a generous replacement, but the 'often helps' tip is a little soft, the 'I've got you while you get dialed in' framing is missing, and 'I'm here for you' is filler.",
+     "Warm and blame-free with a generous replacement and a kind cooling tip, but the 'precision glass parts do best with a little downtime' wording is vague, the 'learning curve' framing is missing and the closing line is a bit generic."
+    ]
+   },
+   "taste_story_scene": {
+    "code": 1.0,
+    "judge": 4.5,
+    "final": 0.725,
+    "why": [
+     "It's tight and filmable, and Doug sounds suitably eager, but Hank's lines are cryptic rather than dry, and \"Ha-ha!\" as a closing line is filler instead of a real joke.",
+     "The voices are distinct and the actions can be filmed, but Hank's lines are cryptic rather than dry, and the ending is just 'Ha-ha!', which signals a laugh without earning one."
+    ]
+   }
+  }
+ },
+ "qwen4": {
+  "final_pct": 97.33,
+  "taste_judge_avg": 7.0,
+  "jobs": {
+   "biz_invoice_coupon": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_invoice_expired": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_email_status": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_sms_tracking": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_stock_check": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_reorder_budget": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_site_fix": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_seo_meta": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_complete_delivered": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_label_lookup": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_inbox_triage": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_warranty_reply": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_storyforge_manifest": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_packing_slip": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_woo_order": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_parts_shelf": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_ship_label": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "taste_ad_copy": {
+    "code": 1.0,
+    "judge": 6.5,
+    "final": 0.825,
+    "why": [
+     "The offer, code and Dec 31 deadline are clear and correct, but headlines 1 and 2 are the same 10%-off angle and the copy is flat, with no real brand voice.",
+     "This is the clearest and most complete ad: it names the product as a ball vape, states the offer, and gives the deadline, with three headlines that each take a different angle (sale, product, urgency), though the wording is still a bit plain and corporate."
+    ]
+   },
+   "taste_customer_reply": {
+    "code": 1.0,
+    "judge": 7.5,
+    "final": 0.875,
+    "why": [
+     "Teaches thermal shock clearly and kindly, says it can happen with a brand-new piece, and offers a generous no-return replacement, but 'didn't last' hints that the part failed and 'not the experience we want you having' sounds corporate.",
+     "Teaches the cooling step most clearly and kindly with good 'learning curve' and 'precision part' framing, a no-return replacement and no blame, held back only by slight filler ('Thanks for reaching out') and an opener that faintly suggests the top failed."
+    ]
+   },
+   "taste_story_scene": {
+    "code": 0.8333333333333334,
+    "judge": 7.0,
+    "final": 0.7667,
+    "why": [
+     "This has the clearest voices (Hank's \"Bread don't read clocks, boy\" against Doug's hummingbird line), concrete filmable actions and a real turn with a decent closing joke, though Doug gets two shots in a row at the end and \"I refuse to help\" doesn't land.",
+     "Doug sounds clearly eager and Hank clearly dry, the actions can be filmed, and the payoff line is a real joke, though 'I refuse to help' and Hank's burn-the-bottom logic don't quite land, and Doug speaks in two shots in a row at the end."
+    ]
+   }
+  }
+ },
+ "inkling2": {
+  "final_pct": 93.63,
+  "taste_judge_avg": 4.0,
+  "jobs": {
+   "biz_invoice_coupon": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_invoice_expired": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_email_status": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_sms_tracking": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_stock_check": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_reorder_budget": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_site_fix": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_seo_meta": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_complete_delivered": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_label_lookup": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_inbox_triage": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_warranty_reply": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "biz_storyforge_manifest": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_packing_slip": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_woo_order": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_parts_shelf": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "vis_ship_label": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "taste_ad_copy": {
+    "code": 1.0,
+    "judge": 5.0,
+    "final": 0.75,
+    "why": [
+     "All three headlines repeat the same holiday-discount idea, 'Deals Are Here' is vague hype, and the primary text never says what the Ruby Twist is.",
+     "The offer and deadline are clear, but all three headlines repeat the same 'Ruby Twist holiday sale' idea, 'Holiday Deals Are Here' is vague, and the primary text never says what the Ruby Twist is."
+    ]
+   },
+   "taste_customer_reply": {
+    "code": 0.25,
+    "judge": 4.5,
+    "final": 0.35,
+    "why": [
+     "The tip is taught clearly, but 'I'd never tell you it was your fault' raises the idea of blame, 'part of the charm' reads oddly, and the invented in-person pickup offer doesn't fit an online shop.",
+     "Saying 'I'd never tell you it was your fault' puts the idea of blame in her head, 'part of the charm' sounds odd, and offering an in-person pickup doesn't fit an online shop, though the cooling tip itself is clear."
+    ]
+   },
+   "taste_story_scene": {
+    "code": 1.0,
+    "judge": 2.5,
+    "final": 0.625,
+    "why": [
+     "Several lines make little sense (\"forge, prove your soul,\" \"Dough waits in the oven, but expectations cannot\"), the voices blur together, and the laugh is only stated in an action note rather than earned.",
+     "The lines are muddled and often don't make sense ('forge, prove your soul', 'expectations cannot'), the actions have tense errors, the two voices blur together, and the closing laugh only shows up in the action, not in a joke."
+    ]
+   }
+  }
+ }
+}

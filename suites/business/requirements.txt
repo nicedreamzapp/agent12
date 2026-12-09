@@ -1,0 +1,6 @@
+# harness, graders, selftests and the stub smoke test
+pillow
+# real model runs (Apple silicon only)
+mlx
+mlx-vlm
+transformers

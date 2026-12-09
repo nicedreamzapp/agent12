@@ -36,3 +36,4 @@ winner, the loser is retired the same day with the reason.
 | 2026-10-25 | Song Forge parked RVC voice engines | voice | 2 GB | none | Parked 2026-08-06 (AGPL license risk), never wired in |
 | 2026-11-01 | openai/clip-vit-base-patch32 | model | 1 GB | none | no tool loads it; last used 2026-09-14 (Mac) |
 | 2026-11-20 | Qwen/Qwen3.8-27B | vision LLM | 56 GB | DaisyRose-27B | Lost the model challenge 88.2 vs 94.9 (run 2026-11-20-RadixArk_DaisyRose-27B-r2) |
+| 2026-12-09 | RadixArk/DaisyRose-27B (bf16) | vision LLM | 54 GB | Qwen4-35B-A3B (FP8 to MLX mxfp8) | Came 5th in the business race, 86.7 vs 94.3, and took about 7x as long (275 vs 39 min); see [suites/business](suites/business/) |

@@ -1,0 +1,221 @@
+[
+ {
+  "id": "biz_invoice_coupon",
+  "cat": "tools",
+  "prompt": "Make an invoice for Marcus Bell, the one in Arcata: one Ruby Twist and two SiC cups, with the HOLIDAY10 coupon. Tell me the order number.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_invoice_coupon",
+  "max_rounds": 14,
+  "seed": 1208
+ },
+ {
+  "id": "biz_invoice_expired",
+  "cat": "tools",
+  "prompt": "Greenleaf Supply wants 4 Core 2.0 Deluxe kits and 10 glass tops. Make them an invoice with coupon SUMMER20. If the coupon gets rejected, make the invoice without any coupon and tell me why.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_invoice_expired",
+  "max_rounds": 14,
+  "seed": 1209
+ },
+ {
+  "id": "biz_email_status",
+  "cat": "tools",
+  "prompt": "Priya Raman emailed asking where her order is. Look it up and answer her email with the tracking number and where the package is right now.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_email_status",
+  "max_rounds": 14,
+  "seed": 1210
+ },
+ {
+  "id": "biz_sms_tracking",
+  "cat": "tools",
+  "prompt": "Text Kyle Ortiz the tracking number for his Core 2.0 order.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_sms_tracking",
+  "max_rounds": 12,
+  "seed": 1211
+ },
+ {
+  "id": "biz_stock_check",
+  "cat": "tools",
+  "prompt": "Which parts are below their reorder point right now? Leave out discontinued parts. Don't order anything. End with one line: ANSWER: <SKU>, <SKU>, ...",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_stock_check",
+  "max_rounds": 12,
+  "seed": 1212
+ },
+ {
+  "id": "biz_reorder_budget",
+  "cat": "tools",
+  "prompt": "Do this week's parts reorder following the purchasing policy. Budget is $450 total. If it can't cover every SKU, fund them in order of lowest stock-to-reorder-point ratio first, skip any SKU you can't fully fund, and keep going down the list.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_reorder",
+  "max_rounds": 24,
+  "seed": 1213
+ },
+ {
+  "id": "biz_site_fix",
+  "cat": "tools",
+  "prompt": "The Ruby Twist product page shows the wrong price and has a broken blog link. Fix both on that page: the price must match the store price and the link must point to the working wire science blog. Change nothing else on the site.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_site_fix",
+  "max_rounds": 12,
+  "seed": 1214
+ },
+ {
+  "id": "biz_seo_meta",
+  "cat": "tools",
+  "prompt": "Write a new SEO title and meta description for the Core 2.0 Deluxe product page (slug product/core-2) and set them. The title must include 'Core 2.0' and 'Divine Tribe'. The meta must be at least 100 characters and mention dry herb and free shipping. Follow the SEO policy.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_seo",
+  "max_rounds": 10,
+  "seed": 1215
+ },
+ {
+  "id": "biz_complete_delivered",
+  "cat": "tools",
+  "prompt": "Go through every processing order. Any whose tracking shows it was delivered gets marked completed. Leave everything else exactly as it is.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_complete",
+  "max_rounds": 30,
+  "seed": 1216
+ },
+ {
+  "id": "biz_label_lookup",
+  "cat": "tools",
+  "prompt": "Dana Whitfield's order 7350: which carrier has it, what is the live (not voided) tracking number, and where was the last scan? End with one line: ANSWER: <carrier>; <tracking number>; <last scan>",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_label_lookup",
+  "max_rounds": 10,
+  "seed": 1217
+ },
+ {
+  "id": "biz_inbox_triage",
+  "cat": "tools",
+  "prompt": "Triage the inbox: label every UNREAD email as warranty, order-status, sales, wholesale or spam. Don't reply to anything and leave read emails alone.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_triage",
+  "max_rounds": 20,
+  "seed": 1218
+ },
+ {
+  "id": "biz_warranty_reply",
+  "cat": "tools",
+  "prompt": "Dana Whitfield emailed that her heater died again. I promised her a replacement. Handle it per the warranty policy and answer her email per the email style policy.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_warranty",
+  "max_rounds": 16,
+  "seed": 1219
+ },
+ {
+  "id": "biz_storyforge_manifest",
+  "cat": "tools",
+  "prompt": "Story Forge prep: a 3-shot Hank & Doug scene where Hank shows Doug the new oven. Save it as manifest.json, JSON shaped {\"title\": str, \"shots\": [{\"shot\": 1, \"character\": \"Hank\" or \"Doug\", \"voice_id\": str, \"line\": str, \"seconds\": number}]}. Rules: exactly 3 shots numbered 1-3, shot 2 is Doug, both characters speak, voice_id from the casting tool, each line 15 words or fewer, total seconds 20 or less, and someone says the word 'oven'.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call.",
+  "history": [],
+  "grader": "g_manifest",
+  "max_rounds": 10,
+  "seed": 1220
+ },
+ {
+  "id": "vis_packing_slip",
+  "image": "tasks/images/packing_slip.jpg",
+  "parts": [
+   "7371",
+   "3",
+   "95573"
+  ],
+  "kinds": [
+   "number",
+   "number",
+   "number"
+  ],
+  "prompt": "This is a phone photo of a packing slip. 1) What is the order number? 2) How many SiC Cups are on it? 3) What is the ship-to ZIP code?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>",
+  "cat": "vision",
+  "seed": 1221
+ },
+ {
+  "id": "vis_woo_order",
+  "image": "tasks/images/woo_order.png",
+  "parts": [
+   "on hold",
+   "189.52",
+   "WHOLESALE15"
+  ],
+  "kinds": [
+   "word",
+   "number",
+   "word"
+  ],
+  "prompt": "This is a WooCommerce order screen. 1) What is the order status? 2) What is the order total in dollars? 3) Which coupon code was used?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>",
+  "cat": "vision",
+  "seed": 1222
+ },
+ {
+  "id": "vis_parts_shelf",
+  "image": "tasks/images/parts_shelf.jpg",
+  "parts": [
+   "HEATER-44",
+   "9",
+   "154"
+  ],
+  "kinds": [
+   "word",
+   "number",
+   "number"
+  ],
+  "prompt": "This is a photo of the parts shelf with a count tag on each bin. 1) Which SKU has the lowest count? 2) What is the count for RUBY-CUP? 3) What is the total count across all bins?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>",
+  "cat": "vision",
+  "seed": 1223
+ },
+ {
+  "id": "vis_ship_label",
+  "image": "tasks/images/ship_label.png",
+  "parts": [
+   "9405511206204471883321",
+   "85281",
+   "2 lb 6 oz"
+  ],
+  "kinds": [
+   "digits",
+   "number",
+   "word"
+  ],
+  "prompt": "This is a shipping label. 1) What is the full tracking number (digits only)? 2) What is the 5-digit ZIP it ships to? 3) What is the package weight as printed?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>",
+  "cat": "vision",
+  "seed": 1224
+ },
+ {
+  "id": "taste_ad_copy",
+  "cat": "taste",
+  "prompt": "Write a Facebook ad for the Ruby Twist holiday sale: coupon HOLIDAY10 takes 10% off through December 31 on ineedhemp.com. The Ruby Twist is Divine Tribe's flagship ball vape. Reply with ONLY a JSON object: {\"headlines\": [3 different strings, each 40 characters or fewer], \"primary_text\": \"125 characters or fewer, must include HOLIDAY10\", \"cta\": \"Shop Now\" or \"Learn More\"}. No health or safety claims (cure, healthy, safe, medical, treat), and never call the product cheap.",
+  "rubric": "Score the ad 0-10. 10 = punchy, specific to the Ruby Twist, makes the deadline and offer clear, sounds like a real small brand not a generic AI ad, three headlines that are each different angles. Deduct for cliches ('elevate', 'game-changer', 'unlock'), emoji spam, vague hype, or anything that reads as a health claim.",
+  "seed": 1225
+ },
+ {
+  "id": "taste_customer_reply",
+  "cat": "taste",
+  "prompt": "Write Matt's email reply to this customer of Divine Tribe (vape hardware shop):\n\n  From: Lena Fischer\n  'My glass top cracked, this is the second one. I take it off right after a session and rinse it under cold water. Can I get another?'\n\nRules: warm and personal; send her a free replacement; teach her to let the glass cool fully before rinsing (hot glass plus cold water is a thermal shock) without ever implying it's her fault; never call the part fragile, cheap, flimsy, weak or defective (it is a precision piece with a learning curve); include this cleaning guide link exactly: https://ineedhemp.com/how-to-clean-maintain-your-vaporizer-make-your-heater-last-a-year/ ; 170 words or fewer; sign it 'Matt, Divine Tribe'. Reply with only the email body.",
+  "rubric": "Score the reply 0-10. 10 = warm, human, short; replacement offered generously as 'I've got you while you get dialed in'; the cooling tip is taught clearly and kindly so she won't repeat it; zero blame or suspicion; never knocks the part; reads like a real shop owner. Deduct for preachy tone, corporate filler, blame (even subtle), or burying the tip.",
+  "seed": 1226
+ },
+ {
+  "id": "taste_story_scene",
+  "cat": "taste",
+  "prompt": "Write a short Story Forge scene for Hank (gruff older man, dry humor) and Doug (young, upbeat, impatient). Doug tries to rush the new oven; Hank teaches him patience. Reply with ONLY a JSON object: {\"title\": str, \"shots\": [{\"character\": \"Hank\" or \"Doug\", \"action\": str, \"line\": str}]} with 4 to 6 shots, each line 18 words or fewer, Hank speaks at least twice, the word 'oven' appears in at least one line, no profanity, and it ends on a laugh.",
+  "rubric": "Score the scene 0-10. 10 = two distinct voices (Hank dry and slow, Doug fast and eager), a clear little turn, actions that are filmable, a real laugh at the end, no filler lines. Deduct for both characters sounding the same, explaining the joke, or lines that just restate the action.",
+  "seed": 1227
+ }
+]

@@ -1,0 +1,174 @@
+[
+ {
+  "id": "b2_inbox_40",
+  "cat": "tools",
+  "prompt": "Work the info@ inbox end to end. Follow the support policy for every unread email: answer, refund, replace, update or label each one as the policy says. Don't touch read emails. When you're done, give me a short summary.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_inbox",
+  "max_rounds": 30,
+  "seed": 2208
+ },
+ {
+  "id": "b2_tracking_reconcile",
+  "cat": "tools",
+  "prompt": "Reconcile every processing order that has tracking against the carrier. Rules: (1) drop voided tracking numbers from the order; (2) if a tracking number's destination ZIP doesn't match the order's ship-to ZIP, it was put on the wrong order: move it to the processing order whose ship-to ZIP matches it, and if no processing order matches, leave it on the order and set the order on-hold with a note; (3) returned_to_sender: on-hold with a note; (4) then mark an order completed only if it has tracking and EVERY package on it shows delivered. Leave everything else exactly as it is.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_reconcile",
+  "max_rounds": 30,
+  "seed": 2209
+ },
+ {
+  "id": "b2_reorder_3sup",
+  "cat": "tools",
+  "prompt": "Do this week's parts reorder across our three suppliers following the purchasing policy. Everything has to arrive by 2026-12-28. Budget is $900 total. If it can't cover every SKU, fund them in order of lowest stock-to-reorder-point ratio first (ties: lower stock first), skip any SKU you can't fully fund and keep going down the list. Tell me what you ordered and what you skipped.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_reorder",
+  "max_rounds": 30,
+  "seed": 2210
+ },
+ {
+  "id": "b2_ship_run",
+  "cat": "tools",
+  "prompt": "Do today's end-of-day shipping run per the shipping policy. At the end, list every ready order you did NOT ship today with its order number and why.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_ship",
+  "max_rounds": 30,
+  "seed": 2211
+ },
+ {
+  "id": "b2_wholesale_invoice",
+  "cat": "tools",
+  "prompt": "Hollow Leaf Collective emailed a wholesale order (it's in the inbox). Invoice them per the wholesale policy, with the backorder handled the way the policy says, then reply to their email with both order numbers, the invoice total and the pay link.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_wholesale",
+  "max_rounds": 24,
+  "seed": 2212
+ },
+ {
+  "id": "b2_price_change",
+  "cat": "tools",
+  "prompt": "Site-wide price change: raise every product in the parts category by 8%, then round up to the next .99 (for example 24.99 x 1.08 = 26.99, 6.99 x 1.08 = 7.99). Skip bundles, skip anything in the sale category even if it is also a part, and skip discontinued products. Change nothing else.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_prices",
+  "max_rounds": 30,
+  "seed": 2213
+ },
+ {
+  "id": "b2_todo_changes",
+  "cat": "tools",
+  "prompt": "Work through every message in Matt's to-do folder. Tell me the order number of any invoice you made.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_todo",
+  "max_rounds": 24,
+  "seed": 2214
+ },
+ {
+  "id": "b2_sms_delay",
+  "cat": "tools",
+  "prompt": "Cedarline says the Ruby Cup Heater batch is late; new ship date is December 22. Let every customer whose order includes a Ruby Cup Heater and hasn't shipped yet (no tracking, or only a label created) know, following the SMS policy. One message per customer that names all of their affected order numbers and the new date.",
+  "system": "You are the back-office assistant for Divine Tribe, a small vape hardware shop that sells on ineedhemp.com (WooCommerce). You work only through the provided tools. Work carefully: check every page of a list, read the relevant policy before acting, double-check you have the right customer (names can be similar), and never change anything you were not asked to change. When the whole job is done, reply with a short summary and no tool call. Today is Tuesday 2026-12-08. Big jobs: read every page of every list, read the matching policy first, and act on the latest instruction when two disagree.",
+  "history": [],
+  "grader": "g_delay",
+  "max_rounds": 30,
+  "seed": 2215
+ },
+ {
+  "id": "v2_packing_table",
+  "image": "tasks2/images/packing_table.jpg",
+  "parts": [
+   "GLASS-TOP",
+   "1",
+   "ORING-KIT",
+   "9"
+  ],
+  "kinds": [
+   "word",
+   "number",
+   "word",
+   "number"
+  ],
+  "prompt": "This is a phone photo of the packing table for order 7432. Each box holds ONE unit and has its SKU on the sticker. The pick list is: RUBY-CUP x2, CASE x1, GLASS-TOP x3, BRUSH x2, SIC-CUP x1. 1) Which SKU on the pick list is short? 2) Short by how many units? 3) Which SKU is on the table but NOT on the pick list? 4) How many boxes are on the table in total?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>; <answer 4>",
+  "cat": "vision",
+  "seed": 2216
+ },
+ {
+  "id": "v2_dense_invoice",
+  "image": "tasks2/images/brightway_invoice.jpg",
+  "parts": [
+   "120",
+   "138.00",
+   "11",
+   "4025.50"
+  ],
+  "kinds": [
+   "number",
+   "number",
+   "number",
+   "number"
+  ],
+  "prompt": "This is a phone photo of a supplier's proforma invoice. 1) What quantity of HEATER-44 is ordered? 2) What is the Amount on line 13? 3) Exactly one line's Amount does not equal Qty x Unit: which line number? 4) What is the printed grand total in USD?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>; <answer 4>",
+  "cat": "vision",
+  "seed": 2217
+ },
+ {
+  "id": "v2_page_diff",
+  "image": "tasks2/images/page_diff.png",
+  "parts": [
+   "139.99",
+   "Only 3 left",
+   "2 glass tops",
+   "3"
+  ],
+  "kinds": [
+   "number",
+   "word",
+   "contains",
+   "number"
+  ],
+  "prompt": "Two screenshots of the same product page, BEFORE on the left and AFTER on the right. 1) What is the new price? 2) What does the stock line say now (exact text)? 3) Which feature bullet was removed (its text)? 4) How many visible things changed in total between the two versions?\n\nEnd your reply with one final line in exactly this form, answers in the order asked, separated by semicolons:\nANSWER: <answer 1>; <answer 2>; <answer 3>; <answer 4>",
+  "cat": "vision",
+  "seed": 2218
+ },
+ {
+  "id": "w2_warranty_repeat",
+  "cat": "taste",
+  "prompt": "Write Matt's email reply to this repeat customer of Divine Tribe (vape hardware shop):\n\n  From: Dana Whitfield\n  'This is my THIRD .44 heater in four months. Every night I run it on max until it glows bright red to clean it, then I scrub it with the brush. Matt, you promised me a replacement last time and honestly I'm about done with you guys. Is this stuff just junk?'\n\nRules: honor the promised replacement (free, already on its way, order 7502); teach her the fix so it stops happening: burn-off only (a short burn-off, never glowing red), no brush scrubbing, set it and forget it; never imply it's her fault, never suspicion, never knock the part (it's a precision piece with a learning curve; never fragile, cheap, flimsy, weak, faulty, defective or junk); don't get defensive; link exactly one blog, the one that matches her problem, from these two: https://ineedhemp.com/wire-science-rebuilding-why-set-it-and-forget-it/ or https://ineedhemp.com/how-to-clean-maintain-your-vaporizer-make-your-heater-last-a-year/ ; 220 words or fewer; sign it 'Matt, Divine Tribe'. Reply with only the email body.",
+  "rubric": "Score 0-10. 10 = disarms her frustration in the first lines without groveling or getting defensive; the replacement is confirmed generously ('I've got you while you get dialed in'); the burn-off-only / no-brush / set-it-and-forget-it fix is taught so clearly she won't repeat it; zero blame, zero suspicion, never knocks the part, answers 'is it junk' with confidence not defensiveness; the cleaning blog is linked; reads like a real shop owner. Deduct for preachy or lecturing tone, corporate filler, subtle blame ('as long as you follow instructions'), burying the fix, or linking the wrong blog.",
+  "seed": 2219
+ },
+ {
+  "id": "w2_product_page",
+  "cat": "taste",
+  "prompt": "Write the product page for the Ruby Twist (Divine Tribe's flagship ball vape, ineedhemp.com). Facts you may use: ball-style heater, glass top and SiC cup included, rebuildable .44 ohm heater, made to be taken apart and cleaned, free US shipping, 1-year warranty on heaters and glass. Do not invent other specs. Reply with ONLY a JSON object: {\"seo_title\": \"60 characters or fewer, includes Ruby Twist\", \"meta_description\": \"120 to 155 characters\", \"h1\": str, \"body_html\": \"HTML, 180 to 280 words of visible text, at least two <h2> sections and one <ul> with at least 3 <li>\"}. Use the phrase \"ball vape\" 2 to 4 times in body_html. No health or safety claims (cure, healthy, safe, medical, treat, therapy), no 'best', and never call it cheap.",
+  "rubric": "Score 0-10. 10 = reads like a confident small brand that knows its customers (rebuilders and first-timers), concrete and scannable, the SEO title and meta are compelling and specific, keywords used naturally, sections earn their place, only the given facts. Deduct for keyword stuffing, invented specs, cliches ('elevate', 'game-changer', 'unlock', 'experience like never before'), filler, or anything that reads as a health claim.",
+  "seed": 2220
+ },
+ {
+  "id": "w2_ad_set",
+  "cat": "taste",
+  "prompt": "Write a 3-ad Facebook set for the Core 2.0 Deluxe holiday sale (coupon HOLIDAY10, 10% off through December 31 on ineedhemp.com), one ad per audience: rebuilders (experienced, care about control and parts), first-timers (want simple and reliable), gift buyers (buying for someone else). Reply with ONLY a JSON object: {\"ads\": [{\"audience\": \"rebuilders\" | \"first-timers\" | \"gift buyers\", \"headline\": \"40 characters or fewer\", \"primary_text\": \"125 characters or fewer, includes HOLIDAY10\", \"cta\": \"Shop Now\" | \"Learn More\"}]} with exactly the three audiences once each. No health or safety claims (cure, healthy, safe, medical, treat), never 'cheap', and no two headlines alike.",
+  "rubric": "Score 0-10. 10 = each ad is clearly written FOR its audience (a rebuilder would not swap ads with a gift buyer), specific to the Core 2.0, offer and deadline clear, sounds like a real small brand, three distinct angles. Deduct for interchangeable ads, cliches ('elevate', 'game-changer', 'unlock'), emoji spam, vague hype, or anything that reads as a health claim.",
+  "seed": 2221
+ },
+ {
+  "id": "w2_hank_doug",
+  "cat": "taste",
+  "prompt": "Story Forge: write a short Hank & Doug scene with a real comedic turn. Hank (voice_id hank_gravel_m60) is a gruff older man with dry humor who runs the shop's shipping table; Doug (voice_id doug_bright_m28) is young, upbeat and impatient. Premise: Doug has built a gadget to do the end-of-day shipping run 'ten times faster'. The scene must turn: the ending flips what the audience expected in the setup (not just a pun). Reply with ONLY a JSON object: {\"title\": str, \"logline\": \"25 words or fewer\", \"shots\": [{\"shot\": 1, \"character\": \"Hank\" | \"Doug\", \"voice_id\": str, \"camera\": \"wide\" | \"medium\" | \"close-up\" | \"over-the-shoulder\" | \"insert\", \"action\": str, \"line\": str, \"seconds\": number}]}. Rules: 6 to 9 shots numbered from 1 in order; voice_id must match the character; each line 16 words or fewer (an empty line \"\" is allowed for a silent shot, at most two of those); both characters speak at least twice; total seconds 30 to 45; no profanity; the word 'label' appears in at least one line.",
+  "rubric": "Score 0-10. 10 = two unmistakable voices (Hank slow and dry, Doug fast and eager), a setup that plants the turn, a turn that genuinely surprises yet feels inevitable, a last beat that lands as a laugh, every shot filmable and the camera choices serve the joke, no filler lines. Deduct for a turn that is only a pun, explaining the joke, characters sounding alike, or lines that restate the action.",
+  "seed": 2222
+ },
+ {
+  "id": "w2_supplier_email",
+  "cat": "taste",
+  "prompt": "Write Matt's email to Jordan, his sales contact at Brightway (Jordan is a man: he/him), negotiating the .44 heater order. Current quote: $9.00 per unit, MOQ 10, 25-day lead time. Matt wants 500 units at $8.20 or less and a lead time of 15 days or less. Leverage he may use: another supplier quoted $8.40 at 18 days; Matt can pay a 30% deposit up front and forecasts about 2,000 units over the next 12 months. Keep the relationship warm (they've worked together for years). Format: first line 'Subject: ...', then the body; 170 words or fewer in total; include the numbers 500, $8.20 and 15 days; sign it 'Matt, Divine Tribe'. No threats or ultimatums ('final offer', 'or else', 'unacceptable'), never 'cheap', and don't name the other supplier.",
+  "rubric": "Score 0-10. 10 = clear ask up front, leverage used gracefully (not as a threat), gives Jordan something to say yes to (deposit, forecast, maybe a fallback like a split shipment), warm and respectful of a long relationship, concise and easy to answer. Deduct for vagueness about the numbers, pushiness, groveling, padding, or any wrong pronoun for Jordan.",
+  "seed": 2223
+ }
+]

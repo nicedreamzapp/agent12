@@ -1,0 +1,32 @@
+{
+ "taste_ad_copy#0": {
+  "A": "qwen4",
+  "B": "inkling2",
+  "C": "daisyrose"
+ },
+ "taste_ad_copy#1": {
+  "A": "daisyrose",
+  "B": "qwen4",
+  "C": "inkling2"
+ },
+ "taste_customer_reply#0": {
+  "A": "daisyrose",
+  "B": "inkling2",
+  "C": "qwen4"
+ },
+ "taste_customer_reply#1": {
+  "A": "daisyrose",
+  "B": "inkling2",
+  "C": "qwen4"
+ },
+ "taste_story_scene#0": {
+  "A": "inkling2",
+  "B": "daisyrose",
+  "C": "qwen4"
+ },
+ "taste_story_scene#1": {
+  "A": "daisyrose",
+  "B": "inkling2",
+  "C": "qwen4"
+ }
+}

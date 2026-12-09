@@ -45,6 +45,8 @@ headless browser. Qwen3.8-27B's Breakout passed ([writeup](writeups/visual_showd
 100% on-device on Apple Silicon. Live board: [nicedreamzapp.github.io/agent12](https://nicedreamzapp.github.io/agent12/).
 MLX builds of the fighters: [huggingface.co/divinetribe](https://huggingface.co/divinetribe).
 
+**2026-12-09:** New separate suite, the [business race](suites/business/): 8 local models on 36 jobs from running my shop (inbox with scams, orders, shipping, suppliers, photos of paperwork, customer writing), code-graded plus a blind judge for the writing. Qwen4-35B-A3B from Qwen's FP8 weights converted to MLX won with 94.3; DaisyRose-27B came 5th with 86.7 and was retired.
+
 **2026-09-19:** Qwen3.8-27B (8-bit) rerun with the DFlash 2 drafter: 12/12 easy and 7/8 hard at roughly 3x the speed of the plain run, still about 3x slower than Qwen3.6-35B-A3B (see `writeups/qwen38_dflash_rerun.md`).
 
 **2026-08-22:** Qwen3.8-27B (8-bit) joins the local table from its own runs (see `writeups/qwen38_vs_qwen36.md`). Muse Glimmer 30B and Nemotron 3 Nano Omni appear in a separate **vendor-reported** section with their publishers' own numbers, credited and linked, until they get a real Agent-12 run.
@@ -170,6 +172,10 @@ MIT.
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s05-rule.svg" width="100%" alt="">
 
+
+## Business race
+
+Which local model can actually run a small shop? 36 jobs from my own business against a mock store, inbox, carrier and supplier set, graded by code on the end state, with a blind judge for the writing. Round 2 ranking (final score): Qwen4-35B-A3B FP8 to MLX 94.3, Qwen4 8-bit 91.4, Qwen4 8-bit with MTP 91.4, Qwen4 6-bit 89.5, DaisyRose-27B bf16 86.7, Qwen4 uncensored 85.7, Inkling 2 Mini 84.8, Qwen4 4-bit 80.7. Harness, graders, selftests, raw transcripts and judge verdicts: [suites/business](suites/business/). It's a separate test, so it isn't comparable to the easy and hard tables.
 
 ## Retired models
 

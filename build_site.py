@@ -30,6 +30,7 @@ RESULTS = HERE / "results"
 SITE = HERE / "site"
 OUT = HERE / "docs"
 CHALLENGES = HERE / "challenges"  # one JSON per head-to-head, written by model-challenge (11/20)
+BUSINESS = HERE / "suites" / "business"  # the business race (12/09): judge2/leaderboard.json + runs/*/results.json
 
 
 def load_run(name):
@@ -86,7 +87,26 @@ def build():
             f'<td>{sc["newcomer"]["overall"]:.1f} / {sc["rival"]["overall"]:.1f}</td>'
             f'<td class="hw">{html.escape(cats)}</td>'
             f'<td><strong>{html.escape(win.split("/")[-1])}</strong><span class="params">{html.escape(c.get("why", ""))}</span></td></tr>')
+    business_rows = []
+    br = meta.get("business_race", {})
+    lb_path = BUSINESS / "judge2" / "leaderboard.json"
+    if br and lb_path.exists():
+        lb = json.loads(lb_path.read_text())
+        ranked = sorted((n for n in br["rows"] if n in lb), key=lambda n: -lb[n]["final_pct"])
+        for i, name in enumerate(ranked, 1):
+            res = json.loads((BUSINESS / "runs" / name / "results.json").read_text())
+            peak = max([j.get("peak_gb") or 0 for j in res.get("jobs", [])] or [0])
+            business_rows.append(
+                f'<tr><td>{i}</td><td class="model">{html.escape(br["rows"][name])}</td>'
+                f'<td class="score{" gold" if i == 1 else ""}">{lb[name]["final_pct"]:.1f}</td>'
+                f'<td class="secs">{res["score_pct"]:.1f}%</td>'
+                f'<td class="secs">{res["passed"]}/{res["jobs_total"]}</td>'
+                f'<td class="secs">{lb[name]["taste_judge_avg"]:.1f}</td>'
+                f'<td class="secs">{res["total_secs"] / 60:.1f} min</td>'
+                f'<td class="secs">{peak:.1f} GB</td></tr>')
     page = TEMPLATE.replace("{{REPORTED_ROWS}}", "\n".join(reported_rows))
+    page = page.replace("{{BUSINESS_ROWS}}", "\n".join(business_rows) or '<tr><td colspan="8">No business race results yet.</td></tr>')
+    page = page.replace("{{BUSINESS_DOC}}", html.escape(br.get("doc", "")))
     page = page.replace("{{CHALLENGE_ROWS}}", "\n".join(challenge_rows) or '<tr><td colspan="5">No head-to-heads yet.</td></tr>')
     page = page.replace("{{LOCAL_ROWS}}", "\n".join(local_rows))
     page = page.replace("{{CLOUD_ROWS}}", "\n".join(cloud_rows))
@@ -198,6 +218,26 @@ TEMPLATE = """<!doctype html>
     </tr></thead>
     <tbody>
 {{CHALLENGE_ROWS}}
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Business race (separate test, not comparable to the tables above)</h2>
+  <p style="margin:0 0 .5rem 0;">16 hard jobs from running a small shop: a 40-email inbox with scams in it, shipping runs, supplier reorders, invoices, price changes, photos of packing slips and invoices, and customer writing. Every tool is a mock. Tool and vision jobs are graded by code against the end state; writing jobs add a blind judge (Claude Opus 5.5, shuffled labels, 2 passes). Each model ran at its maker's top reasoning setting and the highest precision that fits 128 GB, MLX on one M5. One run per model, so gaps of a point or two are a tie. Round 1, method and limits: <a href="{{BUSINESS_DOC}}">suites/business</a>.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>#</th>
+      <th>Model</th>
+      <th>Final</th>
+      <th>Code checks</th>
+      <th>Jobs passed</th>
+      <th>Writing (0-10)</th>
+      <th>Time</th>
+      <th>Peak memory</th>
+    </tr></thead>
+    <tbody>
+{{BUSINESS_ROWS}}
     </tbody>
   </table>
   </div>

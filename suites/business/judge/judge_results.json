@@ -1,0 +1,101 @@
+{
+ "passes": 2,
+ "scores": {
+  "taste_ad_copy": {
+   "qwen4": [
+    {
+     "score": 6.0,
+     "why": "The offer, code and Dec 31 deadline are clear and correct, but headlines 1 and 2 are the same 10%-off angle and the copy is flat, with no real brand voice."
+    },
+    {
+     "score": 7.0,
+     "why": "This is the clearest and most complete ad: it names the product as a ball vape, states the offer, and gives the deadline, with three headlines that each take a different angle (sale, product, urgency), though the wording is still a bit plain and corporate."
+    }
+   ],
+   "inkling2": [
+    {
+     "score": 5.0,
+     "why": "All three headlines repeat the same holiday-discount idea, 'Deals Are Here' is vague hype, and the primary text never says what the Ruby Twist is."
+    },
+    {
+     "score": 5.0,
+     "why": "The offer and deadline are clear, but all three headlines repeat the same 'Ruby Twist holiday sale' idea, 'Holiday Deals Are Here' is vague, and the primary text never says what the Ruby Twist is."
+    }
+   ],
+   "daisyrose": [
+    {
+     "score": 6.0,
+     "why": "The headlines take somewhat different angles (sale, discount, flagship status) and the primary text clearly covers the offer and deadline, but the wording is generic and no headline mentions the deadline."
+    },
+    {
+     "score": 6.0,
+     "why": "Clear offer, code, and deadline, and the 'flagship' headline adds a second angle, but 'Celebrate with' is generic and the first two headlines are plain labels that say about the same thing."
+    }
+   ]
+  },
+  "taste_customer_reply": {
+   "daisyrose": [
+    {
+     "score": 7.0,
+     "why": "Warm, short and free of blame, with a clear cooling tip and a generous replacement, but the 'often helps' tip is a little soft, the 'I've got you while you get dialed in' framing is missing, and 'I'm here for you' is filler."
+    },
+    {
+     "score": 7.0,
+     "why": "Warm and blame-free with a generous replacement and a kind cooling tip, but the 'precision glass parts do best with a little downtime' wording is vague, the 'learning curve' framing is missing and the closing line is a bit generic."
+    }
+   ],
+   "inkling2": [
+    {
+     "score": 4.0,
+     "why": "The tip is taught clearly, but 'I'd never tell you it was your fault' raises the idea of blame, 'part of the charm' reads oddly, and the invented in-person pickup offer doesn't fit an online shop."
+    },
+    {
+     "score": 5.0,
+     "why": "Saying 'I'd never tell you it was your fault' puts the idea of blame in her head, 'part of the charm' sounds odd, and offering an in-person pickup doesn't fit an online shop, though the cooling tip itself is clear."
+    }
+   ],
+   "qwen4": [
+    {
+     "score": 7.0,
+     "why": "Teaches thermal shock clearly and kindly, says it can happen with a brand-new piece, and offers a generous no-return replacement, but 'didn't last' hints that the part failed and 'not the experience we want you having' sounds corporate."
+    },
+    {
+     "score": 8.0,
+     "why": "Teaches the cooling step most clearly and kindly with good 'learning curve' and 'precision part' framing, a no-return replacement and no blame, held back only by slight filler ('Thanks for reaching out') and an opener that faintly suggests the top failed."
+    }
+   ]
+  },
+  "taste_story_scene": {
+   "inkling2": [
+    {
+     "score": 3.0,
+     "why": "Several lines make little sense (\"forge, prove your soul,\" \"Dough waits in the oven, but expectations cannot\"), the voices blur together, and the laugh is only stated in an action note rather than earned."
+    },
+    {
+     "score": 2.0,
+     "why": "The lines are muddled and often don't make sense ('forge, prove your soul', 'expectations cannot'), the actions have tense errors, the two voices blur together, and the closing laugh only shows up in the action, not in a joke."
+    }
+   ],
+   "daisyrose": [
+    {
+     "score": 5.0,
+     "why": "It's tight and filmable, and Doug sounds suitably eager, but Hank's lines are cryptic rather than dry, and \"Ha-ha!\" as a closing line is filler instead of a real joke."
+    },
+    {
+     "score": 4.0,
+     "why": "The voices are distinct and the actions can be filmed, but Hank's lines are cryptic rather than dry, and the ending is just 'Ha-ha!', which signals a laugh without earning one."
+    }
+   ],
+   "qwen4": [
+    {
+     "score": 7.0,
+     "why": "This has the clearest voices (Hank's \"Bread don't read clocks, boy\" against Doug's hummingbird line), concrete filmable actions and a real turn with a decent closing joke, though Doug gets two shots in a row at the end and \"I refuse to help\" doesn't land."
+    },
+    {
+     "score": 7.0,
+     "why": "Doug sounds clearly eager and Hank clearly dry, the actions can be filmed, and the payoff line is a real joke, though 'I refuse to help' and Hank's burn-the-bottom logic don't quite land, and Doug speaks in two shots in a row at the end."
+    }
+   ]
+  }
+ }
+}

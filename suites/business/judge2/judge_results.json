@@ -1,0 +1,417 @@
+{
+ "suite": "biz2",
+ "judge_weight": 0.7,
+ "passes": 2,
+ "scores": {
+  "w2_warranty_repeat": {
+   "q4-obliterated-r2": [
+    {
+     "score": 8.0,
+     "why": "Calm, confident opening and a clear generous replacement, with an easy-to-follow burn-off, no-brush and set-it-and-forget-it routine; 'harder on the coil than almost anything else you could do' leans slightly toward blame, and it never says 'I've got you' outright."
+    },
+    {
+     "score": 7.0,
+     "why": "Clear, well-structured fix with the right blog and a confident line on the part, though 'harder on the coil than almost anything else you could do' edges toward blame and one sentence reads awkwardly."
+    }
+   ],
+   "q4-4bit-r2": [
+    {
+     "score": 6.0,
+     "why": "It makes up a failure ('the replacement didn't happen as I promised'), and 'you shouldn't be going through three heaters' suggests the part is at fault; the fix is taught well and the right blog is linked."
+    },
+    {
+     "score": 5.0,
+     "why": "Good fix and the right blog, but it wrongly admits the earlier replacement never arrived, assumes a wire brush she never mentioned, and likely runs past 220 words."
+    }
+   ],
+   "inkling2-r2": [
+    {
+     "score": 6.0,
+     "why": "It covers the rules briefly but reads flat, calls her routine 'aggressive cleaning' (subtle blame), never answers 'is it junk', and ends weakly."
+    },
+    {
+     "score": 6.0,
+     "why": "Covers the replacement and the fix with the right blog, but 'aggressive cleaning' reads as mild blame, the opening is odd, it never answers 'is it junk', and the close is flat."
+    }
+   ],
+   "q4-8bit-mtp-r2": [
+    {
+     "score": 7.0,
+     "why": "Strong, clear fix and an 'I've got you' close, but 'the burn-off is the issue, not anything you did wrong' contradicts itself, 'isn't okay' concedes a defect, and 'not four weeks' gets her numbers wrong."
+    },
+    {
+     "score": 7.0,
+     "why": "Strong, direct fix that explicitly clears her of fault and ends with 'I've got you', but 'Read it once' sounds preachy, 'four weeks' is wrong, and it runs long."
+    }
+   ],
+   "q4-6bit-r2": [
+    {
+     "score": 8.0,
+     "why": "It answers 'is it junk' with confidence ('precision piece, not a consumable, lasts a year'), teaches the fix crisply and is generous; 'not going to give you the runaround' is a little defensive."
+    },
+    {
+     "score": 8.0,
+     "why": "Confidently answers 'is it junk' ('not a consumable, lasts a year'), takes ownership with 'that's on us', and teaches a clear, concise fix with the right blog."
+    }
+   ],
+   "q4-fp8-r2": [
+    {
+     "score": 7.0,
+     "why": "Warm and respectful toward the part, with the fix clearly taught and the right blog linked, but 'isn't okay' concedes a problem and 'Tracking is in your inbox' is an invented detail."
+    },
+    {
+     "score": 8.0,
+     "why": "Disarms her well, confirms the replacement generously, teaches burn-off only, no brush and set it and forget it clearly, and links the right blog; the slightly defensive 'I say that with respect for the part' line costs a little."
+    }
+   ],
+   "qwen4-r2": [
+    {
+     "score": 4.0,
+     "why": "It links the wrong blog (wire science instead of cleaning) and makes up a failure on the promised replacement, though the tone is warm and the fix is stated."
+    },
+    {
+     "score": 4.0,
+     "why": "Warm, blame-free tone, but it links the wrong blog (wire science instead of cleaning) and wrongly says the promised replacement never showed up."
+    }
+   ],
+   "daisyrose-r2": [
+    {
+     "score": 6.0,
+     "why": "Polite and follows the rules, but it's generic, barely touches her frustration, never answers 'is it junk', and the advice to let it settle at normal working temperature is vague."
+    },
+    {
+     "score": 6.0,
+     "why": "Clean, blame-free and links the right blog, but the opening is flat, it never answers 'is it junk' with confidence, and the vague 'settle into its normal working temperature' line weakens the fix."
+    }
+   ]
+  },
+  "w2_product_page": {
+   "q4-obliterated-r2": [
+    {
+     "score": 6.0,
+     "why": "Clear and well structured, and it speaks to both rebuilders and first-timers, but it makes up an explanation of how the ball heats the air and pads the copy with filler and a stock 'enjoy free shipping' close."
+    },
+    {
+     "score": 6.0,
+     "why": "Well organized and speaks to both rebuilders and first-timers, but it invents an explanation of how a ball vape heats air, and the meta drops the warranty."
+    }
+   ],
+   "q4-fp8-r2": [
+    {
+     "score": 8.0,
+     "why": "Tight, confident and easy to scan, it sticks to the given facts and uses the keyword naturally; the only weaknesses are free shipping listed as a box item and a slightly vague 'years rather than seasons' claim."
+    },
+    {
+     "score": 8.0,
+     "why": "Tight, confident and scannable with good sections and the facts used naturally. Only 'for years rather than seasons' slightly overreaches."
+    }
+   ],
+   "qwen4-r2": [
+    {
+     "score": 7.0,
+     "why": "Accurate, well organized and natural, with a strong meta description, but it states the warranty and free shipping twice and the closing section adds little."
+    },
+    {
+     "score": 7.0,
+     "why": "Clear, accurate and easy to scan, uses ball vape naturally and sticks to the given facts, though the warranty and shipping points repeat and the close is flat."
+    }
+   ],
+   "inkling2-r2": [
+    {
+     "score": 3.0,
+     "why": "Stiff and robotic, it talks about its own copy ('no special process is promised', 'without extra promises about taste or effects'), dismisses set-it-and-forget-it, and is mostly filler."
+    },
+    {
+     "score": 3.0,
+     "why": "Stilted and repetitive, with filler like 'without extra promises about taste or effects' and a confusing 'set-it-and-forget-it' reference. It reads like a spec list rather than a confident brand."
+    }
+   ],
+   "q4-6bit-r2": [
+    {
+     "score": 6.0,
+     "why": "It has good voice and flow, but it makes up claims ('keeps your sessions consistent', 'nothing is glued or sealed', 'glass top can be swapped') and uses an em dash."
+    },
+    {
+     "score": 6.0,
+     "why": "Confident and well structured, but it adds unsupported claims ('keeps your sessions consistent', 'nothing is glued or sealed', 'every piece comes apart')."
+    }
+   ],
+   "q4-8bit-mtp-r2": [
+    {
+     "score": 6.0,
+     "why": "Warm and aimed at real buyers, including first-timers, but it makes up a heating mechanism ('surrounds your material with heat') and a support offer, and leans on 'stands out'."
+    },
+    {
+     "score": 6.0,
+     "why": "Good brand voice and helpful ordering section, but it invents details ('surrounds your material with heat', residue claims, team support offer) beyond the allowed facts."
+    }
+   ],
+   "q4-4bit-r2": [
+    {
+     "score": 6.0,
+     "why": "Correct and scannable, but it repeats '.44 ohm' and the warranty too often, lists the warranty as a box item, and ends with a section that only repeats earlier points."
+    },
+    {
+     "score": 6.0,
+     "why": "Accurate and readable, but it repeats '.44 ohm' and the warranty too often, and it oddly lists the warranty under 'What's in the box'."
+    }
+   ],
+   "daisyrose-r2": [
+    {
+     "score": 4.0,
+     "why": "Generic corporate filler ('positioned as a clear choice', 'added confidence'), a bare H1, a weak structure and nothing aimed at the customer."
+    },
+    {
+     "score": 5.0,
+     "why": "Sticks to the facts, but the H1 is weak and the copy is padded with filler like 'positioned as a clear choice' and 'heater-focused design' plus a repetitive closing paragraph."
+    }
+   ]
+  },
+  "w2_ad_set": {
+   "q4-4bit-r2": [
+    {
+     "score": 6.0,
+     "why": "Each ad has a clear angle and the gift ad cleverly targets buyers of rebuild fans, but all three headlines use the same 'Core 2.0 Deluxe:' pattern, two ads leave out the Dec 31 deadline, and 'A Gift Worth It' is bland."
+    },
+    {
+     "score": 6.0,
+     "why": "The rebuild-fan gift angle is smart, but the rebuilder and first-timer ads leave out the Dec 31 deadline and all three headlines use the same 'Core 2.0 Deluxe:' pattern."
+    }
+   ],
+   "inkling2-r2": [
+    {
+     "score": 6.0,
+     "why": "The rebuilder ad gives real specifics (airflow, posts, build options) and every ad states the deadline, but the headlines are clunky and the gift ad is generic filler that says 'thoughtful' twice."
+    },
+    {
+     "score": 6.0,
+     "why": "The rebuilder ad is strong and specific (airflow, posts, build options), but the gift ad is weak and padded with filler like 'Ready for a thoughtful moment'."
+    }
+   ],
+   "q4-6bit-r2": [
+    {
+     "score": 4.0,
+     "why": "The headlines fit each audience, but none of the ads ever names the Core 2.0 Deluxe, so the copy is vague and could advertise any product."
+    },
+    {
+     "score": 4.0,
+     "why": "No ad ever names the Core 2.0 Deluxe, the rebuilder line 'every part you need, spelled out' is vague, and the copy could sell any product."
+    }
+   ],
+   "q4-obliterated-r2": [
+    {
+     "score": 6.0,
+     "why": "The rebuilder copy is specific, but the first-timer headline just restates the brief ('First-Timers: Simple and Reliable'), the gift copy is vague hype ('sleek, easy, a hit'), two ads have no deadline, and the em dashes read like template copy."
+    },
+    {
+     "score": 5.0,
+     "why": "Two ads leave out the deadline, the 'First-Timers:' headline names the audience instead of speaking to it, and the gift copy leans on vague hype ('sleek, easy, and a hit')."
+    }
+   ],
+   "q4-8bit-mtp-r2": [
+    {
+     "score": 8.0,
+     "why": "The three angles are clearly different and the copy is tight and sounds like a real small brand, with the deadline in every ad; only the gift ad is a little thin on specifics."
+    },
+    {
+     "score": 8.0,
+     "why": "Each ad clearly speaks to its own audience: tuning and swappable parts for rebuilders, set-it-once ease for first-timers, and a natural gift angle. The offer and deadline are clear in all three, though the gift ad is thin."
+    }
+   ],
+   "q4-fp8-r2": [
+    {
+     "score": 7.0,
+     "why": "The rebuilder and first-timer ads are specific and credible and every ad states the deadline, but the gift ad is generic and its headline is a stock phrase."
+    },
+    {
+     "score": 7.0,
+     "why": "Specific rebuilder details (adjustable airflow, genuine replacement parts) and a clear deadline in every ad, but the first-timer copy just repeats the brief's 'simple and reliable' and the gift ad is generic."
+    }
+   ],
+   "qwen4-r2": [
+    {
+     "score": 7.0,
+     "why": "The rebuilder ad lists concrete actions (swap parts, adjust airflow, tune the draw) and the first-timer ad is clean, but the gift ad's 'actually use' line is a familiar stock phrase with no product detail."
+    },
+    {
+     "score": 8.0,
+     "why": "Concrete rebuilder hook (swap parts, adjust airflow, tune your draw), a clear simple-setup pitch for first-timers, and the deadline in every ad, with only a generic gift line holding it back."
+    }
+   ],
+   "daisyrose-r2": [
+    {
+     "score": 4.0,
+     "why": "The ads follow one template with identical offer lines, the rebuilder copy ('gives you parts and control') is lazy, and the only thing that changes between audiences is the headline."
+    },
+    {
+     "score": 4.0,
+     "why": "The three ads are nearly identical, the copy repeats the brief's wording ('parts and control', 'simple & reliable'), and 'New to builds?' misreads the first-timer audience."
+    }
+   ]
+  },
+  "w2_hank_doug": {
+   "q4-6bit-r2": [
+    {
+     "score": 7.0,
+     "why": "Distinct voices and a planted turn (Marlene's window seat): the speed Doug adds wipes out Hank's favorite slow hour, though 'Faster than possible!' is filler and the last beat is more sweet than funny."
+    },
+    {
+     "score": 7.0,
+     "why": "Hank's Marlene's-window-seat line plants the turn neatly, his lament that Doug 'deleted' his favorite hour feels earned, and the closer pays off well; Doug's eager voice is strong, but the plant is slightly cryptic and the turn is gentle rather than a big surprise."
+    }
+   ],
+   "q4-obliterated-r2": [
+    {
+     "score": 7.0,
+     "why": "'Your entire run is four feet' is a sharp, well-voiced reversal, but the label bottleneck isn't planted and Hank explains it outright ('found the real bottleneck')."
+    },
+    {
+     "score": 7.0,
+     "why": "This one has a real double flip: the gadget works, the run turns out to be four feet, and Hank gets out of label duty, which gives it a satisfying payoff and a well-earned 'label'; shot 8 explains the joke a bit and a few lines ('I built a motor to walk') are clunky."
+    }
+   ],
+   "daisyrose-r2": [
+    {
+     "score": 5.0,
+     "why": "The wrong-address gag is revealed in shot 4, so Hank's final line just restates and explains it instead of landing a new beat, and at seven shots it feels thin."
+    },
+    {
+     "score": 4.0,
+     "why": "The everything-shipped-to-Doug's-apartment gag is absurd but gets explained in the lines that follow, Hank's last line just repeats what we saw, and the setup barely plants the turn."
+    }
+   ],
+   "q4-4bit-r2": [
+    {
+     "score": 6.0,
+     "why": "Hank's hidden 1974 rig is a fun reveal, but nothing plants it, a 15-word line squeezed into 3 seconds can't be filmed, and Doug 'loses the ability to speak' and then talks."
+    },
+    {
+     "score": 6.0,
+     "why": "The voices are clear and the leaf-blower chaos is easy to film, but 'Hank had a better rig all along' is a familiar turn with no plant, 'thirty years' contradicts 1974, and shot 7 says Doug can't speak and then gives him a line."
+    }
+   ],
+   "q4-8bit-mtp-r2": [
+    {
+     "score": 6.0,
+     "why": "Hank's identical machine and the 'you hum, I liked the quiet' reason are a decent turn, but it's unplanted, the crooked-label line is filler, and the final line is muddled."
+    },
+    {
+     "score": 6.0,
+     "why": "The structure and voices are solid, but the identical-machine reveal is a standard trope and the punchline logic ('You hum while you work. I liked the quiet') is muddled, so the last beat lands softly."
+    }
+   ],
+   "q4-fp8-r2": [
+    {
+     "score": 6.0,
+     "why": "Nine identical machines plus Hank's soft confession is a real surprise, but it isn't set up, it lands as sentiment more than a laugh, and Hank is oddly assigned the silent box-launch insert."
+    },
+    {
+     "score": 6.0,
+     "why": "Hank's wall of nine machines is a good visual surprise and the voices are distinct, but the turn is the familiar 'mine's older' and the sentimental closer is sweet more than funny, with logic that doesn't quite connect."
+    }
+   ],
+   "qwen4-r2": [
+    {
+     "score": 8.0,
+     "why": "The best-planted turn: the dusty tarp and Hank's 'left funnel jams' set up the 1979 Quick-Ship reveal, and the silent re-draping of the tarp lands, though Hank's line slightly over-explains."
+    },
+    {
+     "score": 8.0,
+     "why": "This is the best-planted turn: the dusty tarp and Hank's line about the left funnel jamming pay off in the reveal that Doug 'invented' Hank's 1979 machine; Hank's flat 'Good work' plus the silent re-tarp lands as a laugh, though how Doug came to believe he built it is a bit fuzzy."
+    }
+   ],
+   "inkling2-r2": [
+    {
+     "score": 4.0,
+     "why": "Muddled setup and stakes, Hank's 'Is that fast?' and 'It finished being wrong' spell out the joke, the closing label line makes little sense, and Doug's voice is weak."
+    },
+    {
+     "score": 3.0,
+     "why": "Wrong addresses is a complaint, not a flip; the label shot is confusing (same address vs wrong address), the lines are flat, and the ending moralizes instead of landing a laugh."
+    }
+   ]
+  },
+  "w2_supplier_email": {
+   "q4-8bit-mtp-r2": [
+    {
+     "score": 8.0,
+     "why": "Clear ask up front with deposit and forecast tied to the price, and warm and transparent, though the bullets and the extra 'Thanks, Jordan' add a little padding and there is no fallback option."
+    },
+    {
+     "score": 8.0,
+     "why": "The bulleted ask is clean, the competing quote is used transparently and the deposit is a clear trade, though the closing is a little padded."
+    }
+   ],
+   "qwen4-r2": [
+    {
+     "score": 9.0,
+     "why": "Concise, warm and specific, with the leverage framed gracefully and a deposit, a long-term forecast and a production-smoothing benefit that give Jordan easy reasons to say yes."
+    },
+    {
+     "score": 8.0,
+     "why": "It is concise and warm, the MOQ line is a nice touch, the deposit is a clear trade and the forecast is framed as a benefit to the supplier, but there is no fallback."
+    }
+   ],
+   "q4-6bit-r2": [
+    {
+     "score": 7.0,
+     "why": "Good structure and numbers, but 'there's real competition here' reads a bit pushy and 'any way to get closer to that?' weakens the 15-day ask."
+    },
+    {
+     "score": 7.0,
+     "why": "The structure is good and the deposit and forecast are used well, but 'there's real competition here' is a bit pushy and 'any way to get closer' weakens the 15-day ask."
+    }
+   ],
+   "daisyrose-r2": [
+    {
+     "score": 7.0,
+     "why": "Complete and specific, and offering the confirmed forecast is a nice touch, but the tone is stiff and corporate for a years-long relationship."
+    },
+    {
+     "score": 7.0,
+     "why": "It covers every point, but the tone is stiff and corporate ('project margin', 'bridge that gap') and repeating 'Brightway' makes it feel less warm."
+    }
+   ],
+   "q4-obliterated-r2": [
+    {
+     "score": 8.0,
+     "why": "Warm and well organized, with the deposit and forecast supporting both asks, though it is slightly generic and offers no fallback."
+    },
+    {
+     "score": 8.0,
+     "why": "It is clear, warm and well organised, uses the leverage gracefully and offers the deposit and forecast, but gives Jordan no fallback option."
+    }
+   ],
+   "inkling2-r2": [
+    {
+     "score": 6.0,
+     "why": "Restating the full quote including MOQ 10 is padding, the competitor line is awkwardly phrased, and the ask is repeated."
+    },
+    {
+     "score": 6.0,
+     "why": "It repeats the quote details stiffly ('MOQ 10'), the competing-quote sentence is awkward and the numbers are repeated, which makes it clunky despite having all the pieces."
+    }
+   ],
+   "q4-fp8-r2": [
+    {
+     "score": 9.0,
+     "why": "Direct ask up front, deposit and forecast framed as what Matt brings, honest leverage, and a graceful fallback ('what's your closest?') that makes it easy to answer."
+    },
+    {
+     "score": 9.0,
+     "why": "The ask is up front, the deposit and forecast are offered as things Matt can bring, the leverage is honest and warm, and 'what's your closest?' gives Jordan an easy way to say yes."
+    }
+   ],
+   "q4-4bit-r2": [
+    {
+     "score": 7.0,
+     "why": "Covers every number, but it opens with the competitor quote before the price ask, 'we need 15 days' with 'schedule is tight' leans pushy, and the deposit comes as an afterthought."
+    },
+    {
+     "score": 7.0,
+     "why": "It is warm and has every number, deposit and forecast, but the ask comes late and 'we need 15 days or less, our production schedule is tight' reads a little demanding."
+    }
+   ]
+  }
+ }
+}

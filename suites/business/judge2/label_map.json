@@ -1,0 +1,102 @@
+{
+ "w2_warranty_repeat#0": {
+  "A": "q4-obliterated-r2",
+  "B": "q4-4bit-r2",
+  "C": "inkling2-r2",
+  "D": "q4-8bit-mtp-r2",
+  "E": "q4-6bit-r2",
+  "F": "q4-fp8-r2",
+  "G": "qwen4-r2",
+  "H": "daisyrose-r2"
+ },
+ "w2_warranty_repeat#1": {
+  "A": "daisyrose-r2",
+  "B": "q4-fp8-r2",
+  "C": "q4-4bit-r2",
+  "D": "q4-obliterated-r2",
+  "E": "inkling2-r2",
+  "F": "q4-8bit-mtp-r2",
+  "G": "q4-6bit-r2",
+  "H": "qwen4-r2"
+ },
+ "w2_product_page#0": {
+  "A": "q4-obliterated-r2",
+  "B": "q4-fp8-r2",
+  "C": "qwen4-r2",
+  "D": "inkling2-r2",
+  "E": "q4-6bit-r2",
+  "F": "q4-8bit-mtp-r2",
+  "G": "q4-4bit-r2",
+  "H": "daisyrose-r2"
+ },
+ "w2_product_page#1": {
+  "A": "inkling2-r2",
+  "B": "qwen4-r2",
+  "C": "daisyrose-r2",
+  "D": "q4-obliterated-r2",
+  "E": "q4-fp8-r2",
+  "F": "q4-4bit-r2",
+  "G": "q4-8bit-mtp-r2",
+  "H": "q4-6bit-r2"
+ },
+ "w2_ad_set#0": {
+  "A": "q4-4bit-r2",
+  "B": "inkling2-r2",
+  "C": "q4-6bit-r2",
+  "D": "q4-obliterated-r2",
+  "E": "q4-8bit-mtp-r2",
+  "F": "q4-fp8-r2",
+  "G": "qwen4-r2",
+  "H": "daisyrose-r2"
+ },
+ "w2_ad_set#1": {
+  "A": "q4-8bit-mtp-r2",
+  "B": "q4-6bit-r2",
+  "C": "q4-fp8-r2",
+  "D": "q4-4bit-r2",
+  "E": "daisyrose-r2",
+  "F": "q4-obliterated-r2",
+  "G": "inkling2-r2",
+  "H": "qwen4-r2"
+ },
+ "w2_hank_doug#0": {
+  "A": "q4-6bit-r2",
+  "B": "q4-obliterated-r2",
+  "C": "daisyrose-r2",
+  "D": "q4-4bit-r2",
+  "E": "q4-8bit-mtp-r2",
+  "F": "q4-fp8-r2",
+  "G": "qwen4-r2",
+  "H": "inkling2-r2"
+ },
+ "w2_hank_doug#1": {
+  "A": "q4-4bit-r2",
+  "B": "q4-obliterated-r2",
+  "C": "q4-8bit-mtp-r2",
+  "D": "qwen4-r2",
+  "E": "inkling2-r2",
+  "F": "daisyrose-r2",
+  "G": "q4-fp8-r2",
+  "H": "q4-6bit-r2"
+ },
+ "w2_supplier_email#0": {
+  "A": "q4-8bit-mtp-r2",
+  "B": "qwen4-r2",
+  "C": "q4-6bit-r2",
+  "D": "daisyrose-r2",
+  "E": "q4-obliterated-r2",
+  "F": "inkling2-r2",
+  "G": "q4-fp8-r2",
+  "H": "q4-4bit-r2"
+ },
+ "w2_supplier_email#1": {
+  "A": "q4-4bit-r2",
+  "B": "q4-obliterated-r2",
+  "C": "daisyrose-r2",
+  "D": "q4-8bit-mtp-r2",
+  "E": "qwen4-r2",
+  "F": "inkling2-r2",
+  "G": "q4-6bit-r2",
+  "H": "q4-fp8-r2"
+ }
+}

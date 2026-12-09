@@ -1,6 +1,6 @@
 {
   "hardware_default": "Apple M5, 128 GB unified memory",
-  "updated": "2026-09-19",
+  "updated": "2026-12-09",
   "rows": {
     "qwen3-coder-30b": {
       "display": "Qwen3-Coder-30B-A3B (MLX 8-bit)",
@@ -85,5 +85,18 @@
       "url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
       "status": "Converted to MLX and run on Apple M5 on 2026-08-13, vision and audio both tested working. Full Agent-12 run not done yet."
     }
-  ]
+  ],
+  "business_race": {
+    "doc": "https://github.com/nicedreamzapp/agent12/tree/main/suites/business",
+    "rows": {
+      "q4-fp8-r2": "Qwen4-35B-A3B, official FP8 converted to MLX mxfp8",
+      "qwen4-r2": "Qwen4-35B-A3B MLX 8-bit (group size 32)",
+      "q4-8bit-mtp-r2": "Qwen4-35B-A3B MLX 8-bit with MTP",
+      "q4-6bit-r2": "Qwen4-35B-A3B MLX 6-bit",
+      "daisyrose-r2": "DaisyRose-27B bf16 (retired 2026-12-09)",
+      "q4-obliterated-r2": "Qwen4-35B-A3B uncensored (OBLITERATED) 8-bit",
+      "inkling2-r2": "Inkling 2 Mini (as shipped, NVFP4/MXFP8)",
+      "q4-4bit-r2": "Qwen4-35B-A3B MLX 4-bit"
+    }
+  }
 }

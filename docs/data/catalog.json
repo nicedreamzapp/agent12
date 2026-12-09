@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-10-30T19:08:50Z",
+ "built_utc": "2026-12-09T18:09:08Z",
  "hardware_default": "Apple M5, 128 GB unified memory",
  "assumptions": {
   "usable_fraction_of_unified_memory": 0.75,
@@ -34,6 +34,17 @@
    "title": "Will it fit a Mac",
    "measures": "Unified memory a model needs, from its own file list and config. Not a speed test.",
    "metrics": [
+    "peak_ram_gb"
+   ],
+   "status": "live"
+  },
+  {
+   "id": "business",
+   "title": "Business race: running a small shop",
+   "measures": "36 jobs from a real small business against a mock shop: inbox with scams, orders, invoices, shipping, suppliers, photos of paperwork, customer writing. Code-graded end states plus a blind judge for writing.",
+   "metrics": [
+    "accuracy",
+    "wall_s",
     "peak_ram_gb"
    ],
    "status": "live"
