@@ -13,7 +13,7 @@ fi
 # wait for the bench driver to finish on its own
 while pgrep -f "run_furball_bench.sh" >/dev/null; do sleep 10; done
 echo "$(date +%H:%M) bench done — restarting Song Forge"
-launchctl bootstrap gui/501 "$HOME/Library/LaunchAgents/com.nicedreamz.songforge-m5-stack.plist" 2>&1
+launchctl bootstrap gui/501 "$HOME/.local/jobs/com.nicedreamz.songforge-m5-stack.plist" 2>&1
 for i in $(seq 1 60); do
   sleep 10
   S=$(curl -s --max-time 5 http://127.0.0.1:8767/api/status)
