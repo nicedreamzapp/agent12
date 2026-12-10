@@ -177,6 +177,9 @@ MIT.
 
 Which local model can actually run a small shop? 36 jobs from my own business against a mock store, inbox, carrier and supplier set, graded by code on the end state, with a blind judge for the writing. Round 2 ranking (final score): Qwen4-35B-A3B FP8 to MLX 94.3, Qwen4 8-bit 91.4, Qwen4 8-bit with MTP 91.4, Qwen4 6-bit 89.5, DaisyRose-27B bf16 86.7, Qwen4 uncensored 85.7, Inkling 2 Mini 84.8, Qwen4 4-bit 80.7. Harness, graders, selftests, raw transcripts and judge verdicts: [suites/business](suites/business/). It's a separate test, so it isn't comparable to the easy and hard tables.
 
+Video: [https://youtu.be/1SsXcPZ0HgQ](https://youtu.be/1SsXcPZ0HgQ)
+Full write-up with method and limits: [https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/](https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/)
+
 ## Retired models
 
 Every model we tested and deleted, and what beat it: [RETIRED.md](RETIRED.md). The model janitor keeps it current.

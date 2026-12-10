@@ -6,6 +6,9 @@ This folder is the whole thing: the jobs, the mock world they run in, the grader
 
 **Short version:** 8 local models, 36 jobs over two rounds, all on one M5 Mac with 128 GB. Qwen4-35B-A3B from Qwen's own FP8 weights, converted to MLX, won round 2 with 94.3. DaisyRose-27B, which won the 11/20 head-to-head on the main board and was my daily model, came 5th with 86.7 and took about 7 times as long, so I retired it on 12/9.
 
+Video: [https://youtu.be/1SsXcPZ0HgQ](https://youtu.be/1SsXcPZ0HgQ)
+Full write-up with method and limits: [https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/](https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/)
+
 ## What it is
 
 36 small-business jobs in two rounds, run against a fake copy of my shop:
