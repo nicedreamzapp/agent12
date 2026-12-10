@@ -1,6 +1,6 @@
 # Business race: which local model can run my shop
 
-I run Divine Tribe, a small vape hardware shop (ineedhemp.com), and I wanted to know which local model should do my everyday work on my Mac. The agent tasks on the main Agent-12 board tell me who can edit files and fix code. They don't tell me who can work an inbox with three scams in it, fix a bad shipping address, or write a warranty reply that doesn't blame the customer. So I built a test out of my own jobs and ran every model through it.
+I run Divine Tribe, an electronic hardware company (ineedhemp.com), and I wanted to know which local model should do my everyday work on my Mac. The agent tasks on the main Agent-12 board tell me who can edit files and fix code. They don't tell me who can work an inbox with three scams in it, fix a bad shipping address, or write a warranty reply that doesn't blame the customer. So I built a test out of my own jobs and ran every model through it.
 
 This folder is the whole thing: the jobs, the mock world they run in, the graders, the tests that prove the graders, the runner, the blind judge, and the raw results from every run I published. It's a separate test from the easy and hard agent suites, so the scores here aren't comparable to the main board.
 
