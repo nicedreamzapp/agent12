@@ -66,7 +66,11 @@ def main():
     from adapters import load_adapter
     adapter = load_adapter(args.adapter)
 
-    sandbox_root = HERE / "sandboxes" / args.run
+    # AGENT12_SANDBOX_ROOT: agents that read instruction files from parent
+    # directories (Claude Code reads every ancestor's CLAUDE.md and
+    # .claude/CLAUDE.md) must run outside the user's home, or the user's own
+    # instructions ride along into the task.
+    sandbox_root = Path(os.environ.get("AGENT12_SANDBOX_ROOT", HERE / "sandboxes")) / args.run
     log_dir = HERE / "logs" / args.run
     results_dir = HERE / "results"
     for p in (sandbox_root, log_dir, results_dir):
