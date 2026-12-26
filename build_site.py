@@ -166,6 +166,8 @@ def video_wall(videos, thumb_prefix="", wrap_class="vw"):
         chips = "".join(f'<span class="vw-chip">{html.escape(m)}</span>' for m in v.get("models", []))
         badge = '<span class="vw-new">New · coming to YouTube</span>' if soon else ""
         link = "" if soon else f' · <a href="https://youtu.be/{vid}" target="_blank" rel="noopener">YouTube</a>'
+        if v.get("article"):
+            link += f' · <a href="{html.escape(v["article"])}" target="_blank" rel="noopener">Write-up</a>'
         tiles.append(
             f'<article class="vw-tile{" vw-feat" if n == 0 else ""}"><button class="vw-play" type="button" data-yt="{html.escape(vid)}" '
             f'aria-label="Play: {html.escape(v["title"])}"><img src="{html.escape(thumb)}" alt="{html.escape(v["title"])}" '
@@ -469,8 +471,7 @@ SNIPPET_HEAD = """<!-- Race video wall: every public local model race/test video
      Built by agent12/build_site.py --wall-snippet from site/videos.json. Not live anywhere.
      Drop inside <div class="dt-sw"> on /software/local-ai-models/; it uses that page's
      --bg-card / --border / --gold / --fg / --muted colors and falls back to the same values on its own.
-     When Night Shift at H1 is on YouTube: replace NEW_YOUTUBE_ID with its id and point the first
-     <img> at https://i.ytimg.com/vi/<id>/hqdefault.jpg (or upload night-shift-h1.jpg). -->
+     Thumbnails load from i.ytimg.com only as they scroll into view; players load only on click. -->
 <section id="race-videos">
   <div class="section-eyebrow">Watch the races</div>
   <h2 class="section-title">Every local AI model race we have filmed, on one Mac</h2>

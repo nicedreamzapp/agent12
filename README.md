@@ -55,7 +55,7 @@ headless browser. Qwen3.8-27B's Breakout passed ([writeup](writeups/visual_showd
 <img src="results/breakout/qwen3.8-27b-dflash-medium_shots/play_005.png" alt="Breakout written by Qwen3.8-27B, captured by the judge" width="420">
 
 **Watch the races:** every public race and test video is on the board's [video wall](https://nicedreamzapp.github.io/agent12/videos/), newest first:
-Night Shift at H1, the 12/25 race (coming to YouTube) ·
+[Night Shift at H1](https://youtu.be/LPicvNwKHkI), the 12/25 race (2026-12-26, [write-up](https://nicedreamzwholesale.com/software/local-ai-models/#night-shift)) ·
 [Best Local LLM for Mac? My Go-To AI Lost to Qwen4 35B](https://youtu.be/1SsXcPZ0HgQ) (2026-12-10) ·
 [Qwen 3.8 27B vs DaisyRose: The Vault Job](https://youtu.be/jyqRrlovQU0) (2026-11-21) ·
 [Which Local AI Should Drive Your Browser?](https://youtu.be/5SbBq7JD0WE) and [Gemma 4 vs Qwen 3.8, 4 tabs at once](https://youtu.be/Ad5R3Wceskk) (2026-09-17) ·
@@ -66,7 +66,7 @@ Night Shift at H1, the 12/25 race (coming to YouTube) ·
 100% on-device on Apple Silicon. Live board: [nicedreamzapp.github.io/agent12](https://nicedreamzapp.github.io/agent12/).
 MLX builds of the fighters: [huggingface.co/divinetribe](https://huggingface.co/divinetribe).
 
-**2026-12-25:** Christmas race on the business suite. Agent-Venus 35B-A3B (a Qwen4 fine-tune for multi-step tool work) scored 85.0 and Muse Glimmer 1.5 30B scored 82.0; Qwen4 35B-A3B mxfp8 held its spot with 94.0 and got every multi-step tool job right. Glimmer's reorder report said $834.50 on a $900 budget while it had placed the same two purchase orders twice ($1,669), which is why every job here is graded on what the model actually did, not what it says.
+**2026-12-25:** Christmas race on the business suite. Agent-Venus 35B-A3B (a Qwen4 fine-tune for multi-step tool work) scored 85.0 and Muse Glimmer 1.5 30B scored 82.0; Qwen4 35B-A3B mxfp8 held its spot with 94.0 and got every multi-step tool job right. Glimmer's reorder report said $834.50 on a $900 budget while it had placed the same two purchase orders twice ($1,669), which is why every job here is graded on what the model actually did, not what it says. Video: [Night Shift at H1](https://youtu.be/LPicvNwKHkI). Write-up: [local AI models](https://nicedreamzwholesale.com/software/local-ai-models/#night-shift).
 
 **2026-12-09:** New separate suite, the [business race](suites/business/): 8 local models on 36 jobs from running my shop (inbox with scams, orders, shipping, suppliers, photos of paperwork, customer writing), code-graded plus a blind judge for the writing. Qwen4-35B-A3B from Qwen's FP8 weights converted to MLX won with 94.3; DaisyRose-27B came 5th with 86.7 and was retired.
 
@@ -202,7 +202,8 @@ Which local model can actually run a small shop? 36 jobs from my own business ag
 
 Video: [https://youtu.be/1SsXcPZ0HgQ](https://youtu.be/1SsXcPZ0HgQ)
 
-**12/25 rematch:** two new models ran the same 16 round 2 jobs against Qwen4's answers, all four judged together: Qwen4 FP8 to MLX 94.0, Qwen4 8-bit 91.6, Agent-Venus 85.0, Muse Glimmer 1.5 30B 82.0. Qwen4 FP8 to MLX stays the current pick. Results only: [suites/business/judge_xmas](suites/business/judge_xmas/). Video: Night Shift at H1, coming to YouTube.
+**12/25 rematch:** two new models ran the same 16 round 2 jobs against Qwen4's answers, all four judged together: Qwen4 FP8 to MLX 94.0, Qwen4 8-bit 91.6, Agent-Venus 85.0, Muse Glimmer 1.5 30B 82.0. Qwen4 FP8 to MLX stays the current pick. Results only: [suites/business/judge_xmas](suites/business/judge_xmas/). Video: [https://youtu.be/LPicvNwKHkI](https://youtu.be/LPicvNwKHkI)
+Write-up: [https://nicedreamzwholesale.com/software/local-ai-models/#night-shift](https://nicedreamzwholesale.com/software/local-ai-models/#night-shift)
 Full write-up with method and limits: [https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/](https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/)
 
 ## Retired models

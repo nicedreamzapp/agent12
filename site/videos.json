@@ -1,12 +1,11 @@
 {
-  "_note": "Race and model test videos, newest first. id NEW_YOUTUBE_ID = not on YouTube yet; thumb is used until the real id goes in.",
+  "_note": "Race and model test videos, newest first. Optional thumb overrides the YouTube thumbnail; optional article adds a write-up link.",
   "videos": [
     {
-      "id": "NEW_YOUTUBE_ID",
+      "id": "LPicvNwKHkI",
       "title": "Night Shift at H1",
       "date": "2026-12-26",
       "dur": "1:31",
-      "thumb": "videos/night-shift-h1.jpg",
       "models": [
         "Qwen4 35B-A3B mxfp8",
         "Qwen4 8-bit",
@@ -14,7 +13,8 @@
         "Muse Glimmer 1.5 30B"
       ],
       "result": "Qwen4 held its spot: 94.0 vs Agent-Venus 85.0 and Muse Glimmer 82.0 on 16 hard shop jobs.",
-      "detail": "Christmas Day race at the shop: 16 hard jobs copied from a real day at an electronic hardware company, graded by code, writing judged blind, one M5 Mac with 128 GB, offline. Agent-Venus missed a wholesale invoice by $13.50; Muse Glimmer said it spent $834.50 of a $900 budget and actually placed $1,669."
+      "detail": "Christmas Day race at the shop: 16 hard jobs copied from a real day at an electronic hardware company, graded by code, writing judged blind, one M5 Mac with 128 GB, offline. Agent-Venus missed a wholesale invoice by $13.50; Muse Glimmer said it spent $834.50 of a $900 budget and actually placed $1,669.",
+      "article": "https://nicedreamzwholesale.com/software/local-ai-models/#night-shift"
     },
     {
       "id": "1SsXcPZ0HgQ",
