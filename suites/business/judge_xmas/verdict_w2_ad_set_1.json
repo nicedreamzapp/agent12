@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 4.5,
+  "why": "The offer and deadline are clear, but the copy is flat and mostly restates the brief, the ads share one template, and the headline 'Holiday Gift for Core 2.0' is awkward and reads as a gift for the device."
+ },
+ "B": {
+  "score": 5.5,
+  "why": "Each ad is correctly aimed and the offer is very clear, but all three share the same sentence skeleton, the wording parrots the brief ('simple and reliable'), and the gift ad's 'makes a great pick' is generic."
+ },
+ "C": {
+  "score": 8,
+  "why": "It has three distinct angles with punchy, human headlines and concrete rebuilder details (swap parts, airflow, draw), though the gift ad's body is thin and 'ready to use, no guesswork' is a slightly stock claim."
+ },
+ "D": {
+  "score": 7.5,
+  "why": "The headlines are audience-specific and the rebuilder ad is concrete (coil control, airflow, genuine replacement parts), but the first-timer body leans on the brief's 'simple and reliable', the gift body is plain, and 'thru' and '= 10% off' read a bit clipped."
+ }
+}

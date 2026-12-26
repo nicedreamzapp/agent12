@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 7,
+  "why": "Clear, scannable and faithful to the facts, with a specific meta that covers the warranty and natural keyword use, though the closing repeats the shipping and warranty points and the voice is a bit plain."
+ },
+ "B": {
+  "score": 7.5,
+  "why": "Has the most confident, human voice, with a strong repair-not-replace angle and a good closing line for rebuilders and first-timers, but the meta omits the warranty and 'for years rather than seasons' slightly overreaches the given facts."
+ },
+ "C": {
+  "score": 4.5,
+  "why": "The title and meta are solid and specific, but the body is stiff and repetitive, restating maintainability and 'glass and SiC components' in corporate phrasing with little customer feel."
+ },
+ "D": {
+  "score": 4,
+  "why": "Padded with filler such as 'follows the modular layout' and 'provides the full package information for this model', it adds an unsupported 'modular' claim, and its SEO title wastes space on the domain instead of saying ball vape."
+ }
+}

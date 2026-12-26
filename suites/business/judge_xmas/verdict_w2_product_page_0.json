@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 4.5,
+  "why": "Accurate and within the rules, but the copy is stiff and corporate ('strong focus on maintainability', 'design centered on disassembly'), repeats the same few facts, and closes on filler with little feel for rebuilders or first-timers."
+ },
+ "B": {
+  "score": 7,
+  "why": "Clear, concrete and scannable, with a useful rebuild-instead-of-retire angle, a specific meta and a complete feature list, though the warranty and shipping are repeated and lines like 'week after week' and 'long haul' are mild padding or stretch."
+ },
+ "C": {
+  "score": 7.5,
+  "why": "The most confident and natural voice, with a strong 'Made to Come Apart' section, a clean SEO title and a real closing line, held back by a slightly redundant opening heading, a meta that omits the warranty, and a mildly unsupported 'for years rather than seasons' claim."
+ },
+ "D": {
+  "score": 4,
+  "why": "Follows the facts but reads as padded and robotic ('follows the modular layout', 'provides the full package information for this model'), leans on an unsupported 'modular' description, and its SEO title leaves out the key term 'ball vape'."
+ }
+}

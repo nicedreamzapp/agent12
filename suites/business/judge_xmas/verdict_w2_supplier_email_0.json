@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 8.5,
+  "why": "Puts 500 units, $8.20 and 15 days up front, acknowledges the gap from the current quote, uses the deposit, forecast and competing quote gracefully, and closes with an easy question ('what's your closest?'), though 'if this run goes well' slightly hedges the forecast and there is no concrete fallback."
+ },
+ "B": {
+  "score": 7,
+  "why": "Warm, with all the numbers and leverage used politely, but it is wordier, the ask sits mid-paragraph, and 'workable middle ground' plus an open-ended close softens the $8.20 and 15-day targets."
+ },
+ "C": {
+  "score": 7.5,
+  "why": "Concise, clear and respectful, with the ask early and the deposit and forecast tied to the price gap, but the phrasing is generic, 'I was hoping' is a bit soft, and it offers no fallback or creative path to yes."
+ },
+ "D": {
+  "score": 8,
+  "why": "Has a clear early ask, ties the deposit to getting materials moving, and frames the forecast as a real benefit for Alice's production schedule, but it never states the current $9.00 price, 'close the gap' is a little vague, and it offers no fallback."
+ }
+}

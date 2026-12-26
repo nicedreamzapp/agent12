@@ -40,7 +40,8 @@ def load_run(name):
     d = json.loads(p.read_text())
     total = round(sum(t["seconds"] for t in d["tasks"].values()), 1)
     return {"score": d["score"], "seconds": total, "run": name,
-            "version": d.get("harness_version", "pre-1.0")}
+            "version": d.get("harness_version", "pre-1.0"),
+            "date": (d.get("started_utc") or "")[:10]}
 
 
 def cellpair(run):
@@ -59,8 +60,10 @@ def build():
     for key, row in meta["rows"].items():
         easy, hard = load_run(row.get("easy")), load_run(row.get("hard"))
         tok = row.get("tok_s")
+        ran = (easy or hard or {}).get("date", "")
         tr = (f'<tr><td class="model">{html.escape(row["display"])}'
               f'<span class="params">{html.escape(row.get("params", ""))}</span></td>'
+              + f'<td class="secs">{ran or "—"}</td>'
               + cellpair(easy) + cellpair(hard)
               + f'<td class="secs">{tok if tok else "—"}</td>'
               + f'<td class="hw">{html.escape(row.get("hardware", hw))}</td></tr>')
@@ -87,32 +90,144 @@ def build():
             f'<td>{sc["newcomer"]["overall"]:.1f} / {sc["rival"]["overall"]:.1f}</td>'
             f'<td class="hw">{html.escape(cats)}</td>'
             f'<td><strong>{html.escape(win.split("/")[-1])}</strong><span class="params">{html.escape(c.get("why", ""))}</span></td></tr>')
-    business_rows = []
     br = meta.get("business_race", {})
-    lb_path = BUSINESS / "judge2" / "leaderboard.json"
-    if br and lb_path.exists():
-        lb = json.loads(lb_path.read_text())
-        ranked = sorted((n for n in br["rows"] if n in lb), key=lambda n: -lb[n]["final_pct"])
-        for i, name in enumerate(ranked, 1):
-            res = json.loads((BUSINESS / "runs" / name / "results.json").read_text())
-            peak = max([j.get("peak_gb") or 0 for j in res.get("jobs", [])] or [0])
-            business_rows.append(
-                f'<tr><td>{i}</td><td class="model">{html.escape(br["rows"][name])}</td>'
-                f'<td class="score{" gold" if i == 1 else ""}">{lb[name]["final_pct"]:.1f}</td>'
-                f'<td class="secs">{res["score_pct"]:.1f}%</td>'
-                f'<td class="secs">{res["passed"]}/{res["jobs_total"]}</td>'
-                f'<td class="secs">{lb[name]["taste_judge_avg"]:.1f}</td>'
-                f'<td class="secs">{res["total_secs"] / 60:.1f} min</td>'
-                f'<td class="secs">{peak:.1f} GB</td></tr>')
+    business_rows = race_rows(br, "judge2")
+    xr = meta.get("xmas_race", {})
+    xmas_rows = race_rows(xr, xr.get("judge", "judge_xmas"), notes=xr.get("notes", {}))
+    videos = json.loads((SITE / "videos.json").read_text())["videos"] if (SITE / "videos.json").exists() else []
     page = TEMPLATE.replace("{{REPORTED_ROWS}}", "\n".join(reported_rows))
     page = page.replace("{{BUSINESS_ROWS}}", "\n".join(business_rows) or '<tr><td colspan="8">No business race results yet.</td></tr>')
     page = page.replace("{{BUSINESS_DOC}}", html.escape(br.get("doc", "")))
+    page = page.replace("{{XMAS_ROWS}}", "\n".join(xmas_rows) or '<tr><td colspan="8">No results yet.</td></tr>')
+    page = page.replace("{{CURRENT_PICK}}", current_pick(meta.get("current_pick")))
+    page = page.replace("{{VIDEO_WALL}}", video_wall(videos, thumb_prefix=""))
     page = page.replace("{{CHALLENGE_ROWS}}", "\n".join(challenge_rows) or '<tr><td colspan="5">No head-to-heads yet.</td></tr>')
     page = page.replace("{{LOCAL_ROWS}}", "\n".join(local_rows))
     page = page.replace("{{CLOUD_ROWS}}", "\n".join(cloud_rows))
     page = page.replace("{{UPDATED}}", meta.get("updated", ""))
     (OUT / "index.html").write_text(page)
-    print(f"wrote {OUT / 'index.html'} ({len(local_rows)} local rows, {len(cloud_rows)} cloud)")
+    (OUT / "videos").mkdir(exist_ok=True)
+    (OUT / "videos" / "index.html").write_text(
+        VIDEOS_PAGE.replace("{{VIDEO_WALL}}", video_wall(videos, thumb_prefix="../")))
+    print(f"wrote {OUT / 'index.html'} ({len(local_rows)} local rows, {len(cloud_rows)} cloud, "
+          f"{len(xmas_rows)} 12/25 rows, {len(videos)} videos)")
+    return videos
+
+
+def race_rows(race, judge_dir, notes=None):
+    """One table row per run in race["rows"], ranked by the blind-judge final score in judge_dir."""
+    out = []
+    lb_path = BUSINESS / judge_dir / "leaderboard.json"
+    if not race or not lb_path.exists():
+        return out
+    lb = json.loads(lb_path.read_text())
+    ranked = sorted((n for n in race["rows"] if n in lb), key=lambda n: -lb[n]["final_pct"])
+    for i, name in enumerate(ranked, 1):
+        res = json.loads((BUSINESS / "runs" / name / "results.json").read_text())
+        peak = max([j.get("peak_gb") or 0 for j in res.get("jobs", [])] or [0])
+        note = (notes or {}).get(name)
+        out.append(
+            f'<tr><td>{i}</td><td class="model">{html.escape(race["rows"][name])}'
+            + (f'<span class="params">{html.escape(note)}</span>' if note else "") + '</td>'
+            f'<td class="score{" gold" if i == 1 else ""}">{lb[name]["final_pct"]:.1f}</td>'
+            f'<td class="secs">{res["score_pct"]:.1f}%</td>'
+            f'<td class="secs">{res["passed"]}/{res["jobs_total"]}</td>'
+            f'<td class="secs">{lb[name]["taste_judge_avg"]:.1f}</td>'
+            f'<td class="secs">{res["total_secs"] / 60:.1f} min</td>'
+            f'<td class="secs">{peak:.1f} GB</td></tr>')
+    return out
+
+
+def current_pick(cp):
+    if not cp:
+        return ""
+    stats = "".join(f'<div class="pk-stat"><b>{html.escape(n)}</b><span>{html.escape(l)}</span></div>'
+                    for n, l in cp.get("stats", []))
+    return (f'<section class="pick"><div class="pk-main"><div class="pk-eyebrow">Current pick · since {html.escape(cp.get("since", ""))}</div>'
+            f'<div class="pk-name">{html.escape(cp["name"])}</div><p>{html.escape(cp.get("line", ""))}</p></div>'
+            f'<div class="pk-stats">{stats}</div></section>')
+
+
+def _fmt_date(d):
+    import datetime
+    try:
+        return datetime.date.fromisoformat(d).strftime("%b %-d, %Y")
+    except ValueError:
+        return d
+
+
+def video_wall(videos, thumb_prefix="", wrap_class="vw"):
+    """Lazy grid of race videos: a thumbnail button per video, the player only loads on click."""
+    tiles = []
+    for n, v in enumerate(videos):
+        vid = v["id"]
+        soon = vid == "NEW_YOUTUBE_ID"
+        thumb = (thumb_prefix + v["thumb"]) if v.get("thumb") else f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+        chips = "".join(f'<span class="vw-chip">{html.escape(m)}</span>' for m in v.get("models", []))
+        badge = '<span class="vw-new">New · coming to YouTube</span>' if soon else ""
+        link = "" if soon else f' · <a href="https://youtu.be/{vid}" target="_blank" rel="noopener">YouTube</a>'
+        tiles.append(
+            f'<article class="vw-tile{" vw-feat" if n == 0 else ""}"><button class="vw-play" type="button" data-yt="{html.escape(vid)}" '
+            f'aria-label="Play: {html.escape(v["title"])}"><img src="{html.escape(thumb)}" alt="{html.escape(v["title"])}" '
+            f'loading="lazy" decoding="async" width="480" height="270"><span class="vw-btn" aria-hidden="true">&#9654;</span>'
+            f'<span class="vw-dur">{html.escape(v.get("dur", ""))}</span>{badge}</button>'
+            f'<div class="vw-body"><div class="vw-meta">{_fmt_date(v["date"])}{link}</div>'
+            f'<h3>{html.escape(v["title"])}</h3><div class="vw-chips">{chips}</div>'
+            f'<p>{html.escape(v.get("result", ""))}</p>'
+            + (f'<div class="vw-detail">{html.escape(v["detail"])}</div>' if v.get("detail") else "")
+            + '</div></article>')
+    return (WALL_CSS + f'<div class="{wrap_class}">' + "".join(tiles) + '</div>' + WALL_JS)
+
+
+WALL_CSS = """<style>
+.vw { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0 0 8px; }
+.vw-tile.vw-feat { grid-column: 1 / -1; flex-direction: row; }
+.vw-feat .vw-play { flex: 0 0 56%; width: 56%; }
+.vw-feat .vw-body { padding: 16px 20px; justify-content: center; gap: 9px; }
+.vw-feat .vw-body h3 { font-size: 1.3rem; }
+.vw-feat .vw-body p { font-size: 1rem; }
+.vw-feat .vw-detail { font-weight: 600; font-size: .9rem; color: var(--fg, #f7f7f7); opacity: .85; }
+.vw-tile { display: flex; flex-direction: column; background: var(--bg-card, #1a1a1a); border: 1px solid var(--border, rgba(212,175,55,0.2));
+  border-radius: 12px; overflow: hidden; }
+.vw-play { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; margin: 0; border: 0;
+  background: #000; cursor: pointer; overflow: hidden; }
+.vw-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vw-play iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vw-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 58px; height: 40px; border-radius: 10px;
+  background: rgba(220,0,0,0.9); color: #fff; font-size: 1.1rem; display: grid; place-items: center; }
+.vw-dur { position: absolute; right: 8px; bottom: 8px; background: rgba(0,0,0,0.78); color: #fff; font-size: .74rem; font-weight: 700;
+  padding: 1px 6px; border-radius: 4px; }
+.vw-new { position: absolute; left: 8px; top: 8px; background: var(--gold, #d4af37); color: #111; font-size: .72rem; font-weight: 800;
+  padding: 2px 8px; border-radius: 999px; }
+.vw-play.soon::after { content: "Coming soon to YouTube"; position: absolute; inset: 0; display: grid; place-items: center;
+  background: rgba(0,0,0,0.72); color: #fff; font-weight: 800; }
+.vw-body { padding: 10px 14px 13px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.vw-meta { font-size: .78rem; font-weight: 700; color: var(--muted, #909090); }
+.vw-meta a { color: var(--gold, #d4af37); text-decoration: none; }
+.vw-body h3 { font-size: .98rem; line-height: 1.3; margin: 0; color: var(--fg, #fff); font-weight: 800; }
+.vw-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.vw-chip { font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; color: var(--gold, #d4af37);
+  background: rgba(212,175,55,0.08); border: 1px solid var(--border, rgba(212,175,55,0.2)); }
+.vw-body p { margin: 0; font-size: .88rem; line-height: 1.45; font-weight: 600; color: var(--fg, #f7f7f7); }
+@media (max-width: 860px) { .vw { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .vw-tile.vw-feat { flex-direction: column; } .vw-feat .vw-play { width: 100%; flex: none; }
+  .vw-feat .vw-body { padding: 10px 14px 13px; } .vw-feat .vw-body h3 { font-size: 1.05rem; } }
+@media (max-width: 520px) { .vw { grid-template-columns: 1fr; gap: 12px; } }
+</style>"""
+
+WALL_JS = """<script>
+(function () {
+  document.querySelectorAll('.vw-play').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-yt');
+      if (!id || id === 'NEW_YOUTUBE_ID') { b.classList.add('soon'); return; }
+      if (b.querySelector('iframe')) return;
+      b.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0" title="' +
+        (b.getAttribute('aria-label') || 'video') + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    });
+  });
+})();
+</script>"""
 
 
 TEMPLATE = """<!doctype html>
@@ -146,8 +261,8 @@ TEMPLATE = """<!doctype html>
            white-space: nowrap; }
   thead th { border-top: none; color: var(--sub); font-size: .78rem;
              text-transform: uppercase; letter-spacing: .06em; }
-  td.model { font-weight: 600; }
-  .params { display: block; font-weight: 400; font-size: .78rem; color: var(--sub); }
+  td.model { font-weight: 600; white-space: normal; min-width: 260px; max-width: 420px; }
+  .params { display: block; font-weight: 400; font-size: .78rem; color: var(--sub); white-space: normal; }
   td.score { font-variant-numeric: tabular-nums; font-weight: 700; }
   td.score.gold { color: var(--gold); }
   td.secs { font-variant-numeric: tabular-nums; color: var(--sub); }
@@ -157,6 +272,18 @@ TEMPLATE = """<!doctype html>
   .foot a { color: var(--accent); }
   .rules { margin-top: 1rem; padding-left: 1.2rem; }
   .rules li { margin: .35rem 0; }
+  .pick { display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; align-items: center; background: var(--panel);
+          border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 10px; padding: 1rem 1.2rem; }
+  .pk-main { flex: 1 1 340px; }
+  .pk-eyebrow { color: var(--gold); font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+  .pk-name { font-size: 1.15rem; font-weight: 700; margin: .15rem 0 .25rem; }
+  .pk-main p { color: var(--sub); font-size: .92rem; }
+  .pk-stats { flex: 1 1 380px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; }
+  .pk-stat { border: 1px solid var(--line); border-radius: 8px; padding: .45rem .6rem; }
+  .pk-stat b { display: block; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+  .pk-stat span { display: block; font-size: .74rem; color: var(--sub); line-height: 1.3; }
+  @media (max-width: 560px) { .pk-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .vw { --bg-card: var(--panel); --border: var(--line); --fg: var(--ink); --muted: var(--sub); --gold: var(--accent); }
 </style>
 </head>
 <body>
@@ -167,17 +294,46 @@ TEMPLATE = """<!doctype html>
   judged by the filesystem, never by the model's prose. Temperature 0, fixed
   caps, fresh sandbox per task, one variable moved per comparison.</p>
 
-  <h2>Local models</h2>
+{{CURRENT_PICK}}
+
+  <h2 id="videos">Watch the races</h2>
+  <p class="tag" style="margin-bottom:.8rem;">Every public race and model test video, newest first. Tap a thumbnail to play it here. <a href="videos/" style="color:var(--accent);">Video page</a></p>
+{{VIDEO_WALL}}
+
+  <h2>Christmas race, 2026-12-25 (business suite, round 2)</h2>
+  <p style="margin:0 0 .5rem 0;">Two new models tried to take the current pick's job: Agent-Venus 35B-A3B (a Qwen4 fine-tune built for multi-step tool work) and Muse Glimmer 1.5 30B. Same 16 hard jobs as the 12/8 round 2, same mock shop, same top reasoning setting, run on the same M5. The writing jobs of all four runs were judged blind together, so the Qwen4 numbers move a few tenths from the 12/8 table. One run per model, so gaps of a point or two are a tie; these gaps are not.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>#</th>
+      <th>Model</th>
+      <th>Final</th>
+      <th>Code checks</th>
+      <th>Jobs passed</th>
+      <th>Writing (0-10)</th>
+      <th>Time</th>
+      <th>Peak memory</th>
+    </tr></thead>
+    <tbody>
+{{XMAS_ROWS}}
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Local models, agent coding suites (history, run Aug to Sep 2026)</h2>
   <p class="tag">Measured in Agent-12's own reference harness (Anvil, a ~550-token native
   terminal engine with per-model tool-call dialects) — <b>not inside Claude Code</b>. The same
   model inside Claude Code as installed scores and times differently, because that harness
   sends far more tool tokens per turn; the harness is held fixed here so models can be
   compared with each other. See <a href="https://github.com/nicedreamzapp/agent12/blob/main/METHODOLOGY.md">METHODOLOGY</a>
-  and the measured gap in <a href="https://github.com/nicedreamzapp/agent12/issues/1">issue #1</a>.</p>
+  and the measured gap in <a href="https://github.com/nicedreamzapp/agent12/issues/1">issue #1</a>.
+  These rows are kept as history with their run dates. Qwen4 35B-A3B has not been through these
+  two suites yet; its results are the business races above and below.</p>
   <div class="tablewrap">
   <table>
     <thead><tr>
       <th>Model</th>
+      <th>Run</th>
       <th>Easy (12)</th><th>time</th>
       <th>Hard (8)</th><th>time</th>
       <th>tok/s</th>
@@ -194,6 +350,7 @@ TEMPLATE = """<!doctype html>
   <table>
     <thead><tr>
       <th>Model</th>
+      <th>Run</th>
       <th>Easy (12)</th><th>time</th>
       <th>Hard (8)</th><th>time</th>
       <th>tok/s</th>
@@ -222,7 +379,7 @@ TEMPLATE = """<!doctype html>
   </table>
   </div>
 
-  <h2>Business race (separate test, not comparable to the tables above)</h2>
+  <h2>Business race, 2026-12-08 (separate test, not comparable to the coding tables)</h2>
   <p style="margin:0 0 .5rem 0;">16 hard jobs from running a small shop: a 40-email inbox with scams in it, shipping runs, supplier reorders, invoices, price changes, photos of packing slips and invoices, and customer writing. Every tool is a mock. Tool and vision jobs are graded by code against the end state; writing jobs add a blind judge (Claude Opus 5.5, shuffled labels, 2 passes). Each model ran at its maker's top reasoning setting and the highest precision that fits 128 GB, MLX on one M5. One run per model, so gaps of a point or two are a tie. Round 1, method and limits: <a href="{{BUSINESS_DOC}}">suites/business</a>.</p>
   <div class="tablewrap">
   <table>
@@ -295,5 +452,37 @@ TEMPLATE = """<!doctype html>
 </html>
 """
 
+VIDEOS_PAGE = (TEMPLATE.split("<body>")[0].replace(
+    "<title>Agent-12 — the local agent leaderboard</title>",
+    "<title>Agent-12 · race videos</title>") + """<body>
+<main>
+  <h1>Agent-12 <span style="color:var(--sub); font-weight:400;">· race videos</span></h1>
+  <p class="tag">Every public local model race and test we have filmed, newest first. Tap a thumbnail
+  to play it here. Scores and method for each race are on <a href="../" style="color:var(--accent);">the board</a>.</p>
+{{VIDEO_WALL}}
+</main>
+</body>
+</html>
+""")
+
+SNIPPET_HEAD = """<!-- Race video wall: every public local model race/test video, newest first.
+     Built by agent12/build_site.py --wall-snippet from site/videos.json. Not live anywhere.
+     Drop inside <div class="dt-sw"> on /software/local-ai-models/; it uses that page's
+     --bg-card / --border / --gold / --fg / --muted colors and falls back to the same values on its own.
+     When Night Shift at H1 is on YouTube: replace NEW_YOUTUBE_ID with its id and point the first
+     <img> at https://i.ytimg.com/vi/<id>/hqdefault.jpg (or upload night-shift-h1.jpg). -->
+<section id="race-videos">
+  <div class="section-eyebrow">Watch the races</div>
+  <h2 class="section-title">Every local AI model race we have filmed, on one Mac</h2>
+"""
+
 if __name__ == "__main__":
-    build()
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--wall-snippet", help="also write the video wall as a standalone HTML snippet here")
+    ap.add_argument("--wall-thumb-prefix", default="", help="prefix for local thumbnails in the snippet")
+    a = ap.parse_args()
+    vids = build()
+    if a.wall_snippet:
+        Path(a.wall_snippet).write_text(SNIPPET_HEAD + video_wall(vids, thumb_prefix=a.wall_thumb_prefix) + "\n</section>\n")
+        print(f"wrote {a.wall_snippet}")

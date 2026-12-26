@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 5,
+  "why": "Warm, human voice with a clear one-line routine and a direct apology, but it links the wire-science blog instead of the cleaning one, wrongly implies the replacement never showed up, says the routine 'wears these out early', and never directly answers the junk question."
+ },
+ "B": {
+  "score": 6.5,
+  "why": "Correct blog, replacement confirmed up front, blame-free and clear on burn-off only, no brush and set-it-and-forget-it, but it reads like a corporate manual, gives little reason why, and never really answers 'is it junk'."
+ },
+ "C": {
+  "score": 7.5,
+  "why": "Strong, disarming opening with a generous replacement, the most vivid and memorable teaching of the fix, the right blog and real shop-owner voice, though 'harder on the coil than any residue' and 'I say that with respect for the part' come off slightly pointed and defensive, and the junk question is only answered indirectly."
+ },
+ "D": {
+  "score": 5.5,
+  "why": "Accurate, blame-free and links the right blog, but 'Thank you for flagging this' is corporate filler that underplays her frustration, the junk question goes unanswered, and the fix is stated blandly without explaining why glowing red or brushing matters."
+ }
+}

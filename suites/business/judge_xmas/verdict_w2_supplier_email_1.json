@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 8.5,
+  "why": "Clear ask up front with all the numbers, a deposit framed as covering Alice's materials, the competing quote disclosed gracefully, and an easy-to-answer close inviting his closest offer, though 'I'll be straight with you' and 'if this run goes well' add slight pressure and there is no concrete fallback."
+ },
+ "B": {
+  "score": 7.5,
+  "why": "Concise, warm and polite with every key number and a simple closing request, but 'I was hoping we could' softens the ask, the current 25-day lead time isn't mentioned, and it offers no fallback or explanation of how the deposit helps Alice."
+ },
+ "C": {
+  "score": 7,
+  "why": "Warm and complete on the numbers with respectful use of the other quote, but it is wordier, restates the quote before getting to the ask, uses vague filler like 'build on our usual arrangement', and weakens its position by volunteering a 'middle ground'."
+ },
+ "D": {
+  "score": 8,
+  "why": "Clear early ask with the deposit and forecast tied to real benefits for Alice's materials and production schedule, but it never states the $9.00 quote, 'well past your MOQ' and 'close the gap' push slightly, and it ends on a loose 'let me know your thoughts' rather than a specific request."
+ }
+}

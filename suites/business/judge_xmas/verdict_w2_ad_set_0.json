@@ -1,0 +1,18 @@
+{
+ "A": {
+  "score": 5,
+  "why": "Offer and deadline are complete and each ad names its audience, but the copy mostly parrots the brief ('for rebuilders', 'simple and reliable', 'makes a great pick') with the same closing sentence three times and little specific to the Core 2.0."
+ },
+ "B": {
+  "score": 4,
+  "why": "The offer is clear, but the ads are templated and flat, all three headlines lean on the product name, and 'Holiday Gift for Core 2.0' reads as a gift for the device rather than for a person."
+ },
+ "C": {
+  "score": 7,
+  "why": "Three distinct angles with strong audience-specific headlines such as 'Full coil control, every part stocked' and 'The gift they'll actually use', though the first-timer body repeats the brief, the gift body is thin, and 'every part stocked' is a risky promise."
+ },
+ "D": {
+  "score": 8,
+  "why": "It has the most natural small-brand voice and clearly separate angles, with 'Rebuild. Tune. Make it yours.' and 'Set it up once. Just use it.' speaking directly to their audiences, held back by a generic gift body and a slight clash between 'set it up once' and 'arrives ready to use'."
+ }
+}

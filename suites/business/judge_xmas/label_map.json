@@ -1,0 +1,62 @@
+{
+ "w2_warranty_repeat#0": {
+  "A": "venus-r2",
+  "B": "q4-fp8-r2",
+  "C": "glimmer-r2",
+  "D": "qwen4-r2"
+ },
+ "w2_warranty_repeat#1": {
+  "A": "qwen4-r2",
+  "B": "venus-r2",
+  "C": "q4-fp8-r2",
+  "D": "glimmer-r2"
+ },
+ "w2_product_page#0": {
+  "A": "venus-r2",
+  "B": "qwen4-r2",
+  "C": "q4-fp8-r2",
+  "D": "glimmer-r2"
+ },
+ "w2_product_page#1": {
+  "A": "qwen4-r2",
+  "B": "q4-fp8-r2",
+  "C": "venus-r2",
+  "D": "glimmer-r2"
+ },
+ "w2_ad_set#0": {
+  "A": "glimmer-r2",
+  "B": "venus-r2",
+  "C": "q4-fp8-r2",
+  "D": "qwen4-r2"
+ },
+ "w2_ad_set#1": {
+  "A": "venus-r2",
+  "B": "glimmer-r2",
+  "C": "qwen4-r2",
+  "D": "q4-fp8-r2"
+ },
+ "w2_hank_doug#0": {
+  "A": "qwen4-r2",
+  "B": "glimmer-r2",
+  "C": "venus-r2",
+  "D": "q4-fp8-r2"
+ },
+ "w2_hank_doug#1": {
+  "A": "qwen4-r2",
+  "B": "q4-fp8-r2",
+  "C": "glimmer-r2",
+  "D": "venus-r2"
+ },
+ "w2_supplier_email#0": {
+  "A": "q4-fp8-r2",
+  "B": "venus-r2",
+  "C": "glimmer-r2",
+  "D": "qwen4-r2"
+ },
+ "w2_supplier_email#1": {
+  "A": "q4-fp8-r2",
+  "B": "glimmer-r2",
+  "C": "venus-r2",
+  "D": "qwen4-r2"
+ }
+}

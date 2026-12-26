@@ -21,29 +21,52 @@ files the model left behind.
 
 <a id="board"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s02-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s02-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s02-banner.svg" width="100%" alt="02. The scoreboard. Local models on one Apple M5, 128 GB"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s02-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s02-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/agent12/22c67283a9463411c5098c78baca57c7f63250c3/assets/readme/s02-r1.svg" width="100%" alt="12/12 Qwen3.6-35B-A3B easy. 8/8 Qwen3.6-35B-A3B hard. 6 models on the board."></picture>
+<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/agent12/main/assets/readme/s02-r1-1226-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/agent12/main/assets/readme/s02-r1-1226-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/agent12/main/assets/readme/s02-r1-1226.svg" width="100%" alt="94.0 Qwen4 35B-A3B, current pick. 85.0 Agent-Venus, 12/25 race. 82.0 Muse Glimmer 1.5, 12/25 race."></picture>
 
-**Proof it works** (from the result files in [`results/`](results/), the same
-ones [`build_site.py`](build_site.py) renders into the [live board](https://nicedreamzapp.github.io/agent12/)):
+**Current pick: Qwen4 35B-A3B** (Qwen's official FP8 weights converted to MLX mxfp8), on one Apple M5 with 128 GB, offline.
+It won the 12/8 [business race](suites/business/) with 94.3 and held its spot on 12/25 against two new challengers.
+Every number below comes from the result files in this repo, the same ones [`build_site.py`](build_site.py) renders into the [live board](https://nicedreamzapp.github.io/agent12/).
 
-| Model (all on one Apple M5, 128 GB, except the cloud row) | easy | hard |
-|---|---|---|
-| Qwen3.6-35B-A3B (MLX 8-bit) | 12/12 in 64.2s | 8/8 in 125.2s |
-| Qwen3-Coder-30B-A3B (MLX 8-bit) | 12/12 in 42.6s | 7/8 in 391.5s |
-| Gemma 4 31B (MLX 4-bit) | 11/12 in 92.1s | 8/8 in 347.9s |
-| Qwen3.8-27B (MLX 8-bit) + DFlash 2 drafter | 12/12 in 122.0s | 7/8 in 401.4s |
-| DeepSeek V4 Flash (2-bit, ds4.c) | 12/12 in 203.2s | 8/8 in 550.8s |
-| Claude Sonnet 5 (cloud reference, same engine) | 12/12 in 122.0s | 8/8 in 131.0s |
+**Christmas race, 2026-12-25** (business suite round 2: 16 hard shop jobs, code-graded, writing judged blind, all four runs judged together):
+
+| # | Model | Final | Jobs passed | Writing (0-10) | Time | What happened |
+|---|---|---|---|---|---|---|
+| 1 | Qwen4 35B-A3B, FP8 to MLX mxfp8 (current pick) | **94.0** | 15/16 | 7.3 | 39.0 min | Every multi-step tool job fully right |
+| 2 | Qwen4 35B-A3B, MLX 8-bit | 91.6 | 13/16 | 7.1 | 36.8 min | Same model, plain 8-bit build |
+| 3 | Agent-Venus 35B-A3B, MLX 8-bit (Qwen4 fine-tune for tool work) | 85.0 | 13/16 | 5.2 | 27.3 min | Wholesale invoice $13.50 low ($2,369.25 vs $2,382.75), lost points on 3 tool jobs |
+| 4 | Muse Glimmer 1.5 30B, MLX bf16 | 82.0 | 12/16 | 5.4 | 118.6 min | Reported $834.50 on a $900 reorder budget, actually placed the same two orders twice: $1,669 |
+
+Judge verdicts and per-job scores: [`suites/business/judge_xmas/`](suites/business/judge_xmas/), [`runs/venus-r2`](suites/business/runs/venus-r2/results.json), [`runs/glimmer-r2`](suites/business/runs/glimmer-r2/results.json).
+
+**History: agent coding suites** (the original easy and hard tables, run 2026-08-10 to 2026-09-19; Qwen4 has not been through these two suites yet):
+
+| Model (all on one Apple M5, 128 GB, except the cloud row) | run | easy | hard |
+|---|---|---|---|
+| Qwen3.6-35B-A3B (MLX 8-bit) | 2026-08-10 | 12/12 in 64.2s | 8/8 in 125.2s |
+| Qwen3-Coder-30B-A3B (MLX 8-bit), retired | 2026-08-10 | 12/12 in 42.6s | 7/8 in 391.5s |
+| Gemma 4 31B (MLX 4-bit) | 2026-08-10 | 11/12 in 92.1s | 8/8 in 347.9s |
+| Qwen3.8-27B (MLX 8-bit) + DFlash 2 drafter | 2026-09-19 | 12/12 in 122.0s | 7/8 in 401.4s |
+| DeepSeek V4 Flash (2-bit, ds4.c) | 2026-08-10 | 12/12 in 203.2s | 8/8 in 550.8s |
+| Claude Sonnet 5 (cloud reference, same engine) | 2026-08-10 | 12/12 in 122.0s | 8/8 in 131.0s |
 
 A side bench has models write one HTML file that a script then plays in a
 headless browser. Qwen3.8-27B's Breakout passed ([writeup](writeups/visual_showdown_2026-09-19.md)):
 
 <img src="results/breakout/qwen3.8-27b-dflash-medium_shots/play_005.png" alt="Breakout written by Qwen3.8-27B, captured by the judge" width="420">
 
-**Run the winner:** every model on this board plugs straight into
+**Watch the races:** every public race and test video is on the board's [video wall](https://nicedreamzapp.github.io/agent12/videos/), newest first:
+Night Shift at H1, the 12/25 race (coming to YouTube) ·
+[Best Local LLM for Mac? My Go-To AI Lost to Qwen4 35B](https://youtu.be/1SsXcPZ0HgQ) (2026-12-10) ·
+[Qwen 3.8 27B vs DaisyRose: The Vault Job](https://youtu.be/jyqRrlovQU0) (2026-11-21) ·
+[Which Local AI Should Drive Your Browser?](https://youtu.be/5SbBq7JD0WE) and [Gemma 4 vs Qwen 3.8, 4 tabs at once](https://youtu.be/Ad5R3Wceskk) (2026-09-17) ·
+[HumanEval on a MacBook, 81.7%](https://youtu.be/muq7VdgxqRk) and [Qwen3-Coder 30B coding agent](https://youtu.be/ychzIurJW34) (2026-04-29).
+
+**Run the current pick:** every model on this board plugs straight into
 [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local) — Claude Code,
 100% on-device on Apple Silicon. Live board: [nicedreamzapp.github.io/agent12](https://nicedreamzapp.github.io/agent12/).
 MLX builds of the fighters: [huggingface.co/divinetribe](https://huggingface.co/divinetribe).
+
+**2026-12-25:** Christmas race on the business suite. Agent-Venus 35B-A3B (a Qwen4 fine-tune for multi-step tool work) scored 85.0 and Muse Glimmer 1.5 30B scored 82.0; Qwen4 35B-A3B mxfp8 held its spot with 94.0 and got every multi-step tool job right. Glimmer's reorder report said $834.50 on a $900 budget while it had placed the same two purchase orders twice ($1,669), which is why every job here is graded on what the model actually did, not what it says.
 
 **2026-12-09:** New separate suite, the [business race](suites/business/): 8 local models on 36 jobs from running my shop (inbox with scams, orders, shipping, suppliers, photos of paperwork, customer writing), code-graded plus a blind judge for the writing. Qwen4-35B-A3B from Qwen's FP8 weights converted to MLX won with 94.3; DaisyRose-27B came 5th with 86.7 and was retired.
 
@@ -178,6 +201,8 @@ MIT.
 Which local model can actually run a small shop? 36 jobs from my own business against a mock store, inbox, carrier and supplier set, graded by code on the end state, with a blind judge for the writing. Round 2 ranking (final score): Qwen4-35B-A3B FP8 to MLX 94.3, Qwen4 8-bit 91.4, Qwen4 8-bit with MTP 91.4, Qwen4 6-bit 89.5, DaisyRose-27B bf16 86.7, Qwen4 uncensored 85.7, Inkling 2 Mini 84.8, Qwen4 4-bit 80.7. Harness, graders, selftests, raw transcripts and judge verdicts: [suites/business](suites/business/). It's a separate test, so it isn't comparable to the easy and hard tables.
 
 Video: [https://youtu.be/1SsXcPZ0HgQ](https://youtu.be/1SsXcPZ0HgQ)
+
+**12/25 rematch:** two new models ran the same 16 round 2 jobs against Qwen4's answers, all four judged together: Qwen4 FP8 to MLX 94.0, Qwen4 8-bit 91.6, Agent-Venus 85.0, Muse Glimmer 1.5 30B 82.0. Qwen4 FP8 to MLX stays the current pick. Results only: [suites/business/judge_xmas](suites/business/judge_xmas/). Video: Night Shift at H1, coming to YouTube.
 Full write-up with method and limits: [https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/](https://nicedreamzwholesale.com/2026/12/10/best-local-llm-128gb-mac-qwen4-vs-inkling-2-mini-vs-daisyrose/)
 
 ## Retired models

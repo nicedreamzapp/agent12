@@ -1,0 +1,85 @@
+{
+  "_note": "Race and model test videos, newest first. id NEW_YOUTUBE_ID = not on YouTube yet; thumb is used until the real id goes in.",
+  "videos": [
+    {
+      "id": "NEW_YOUTUBE_ID",
+      "title": "Night Shift at H1",
+      "date": "2026-12-26",
+      "dur": "1:31",
+      "thumb": "videos/night-shift-h1.jpg",
+      "models": [
+        "Qwen4 35B-A3B mxfp8",
+        "Qwen4 8-bit",
+        "Agent-Venus 35B-A3B",
+        "Muse Glimmer 1.5 30B"
+      ],
+      "result": "Qwen4 held its spot: 94.0 vs Agent-Venus 85.0 and Muse Glimmer 82.0 on 16 hard shop jobs.",
+      "detail": "Christmas Day race at the shop: 16 hard jobs copied from a real day at an electronic hardware company, graded by code, writing judged blind, one M5 Mac with 128 GB, offline. Agent-Venus missed a wholesale invoice by $13.50; Muse Glimmer said it spent $834.50 of a $900 budget and actually placed $1,669."
+    },
+    {
+      "id": "1SsXcPZ0HgQ",
+      "title": "Best Local LLM for Mac? My Go-To AI Lost to Qwen4 35B",
+      "date": "2026-12-10",
+      "dur": "1:15",
+      "models": [
+        "Qwen4 35B-A3B",
+        "DaisyRose-27B",
+        "Inkling 2 Mini"
+      ],
+      "result": "Qwen4 FP8 to MLX won round 2 with 94.3 in 39 min; DaisyRose 86.7 in 275 min."
+    },
+    {
+      "id": "jyqRrlovQU0",
+      "title": "Qwen 3.8 27B vs DaisyRose: The Vault Job",
+      "date": "2026-11-21",
+      "dur": "1:39",
+      "models": [
+        "DaisyRose-27B",
+        "Qwen 3.8 27B"
+      ],
+      "result": "DaisyRose won 94.9 to 88.2 on 18 code-graded jobs, both at full bf16."
+    },
+    {
+      "id": "5SbBq7JD0WE",
+      "title": "Which Local AI Should Drive Your Browser? Gemma 4 vs Qwen 3.8",
+      "date": "2026-09-17",
+      "dur": "1:28",
+      "models": [
+        "Gemma 4 31B",
+        "Qwen 3.8 27B"
+      ],
+      "result": "Both got every answer right; on the upgraded server Gemma finished in about a minute, over twice as fast."
+    },
+    {
+      "id": "Ad5R3Wceskk",
+      "title": "Gemma 4 vs Qwen 3.8: Browser Agents Running 4 Tabs at Once",
+      "date": "2026-09-17",
+      "dur": "2:22",
+      "models": [
+        "Gemma 4 31B",
+        "Qwen 3.8 27B"
+      ],
+      "result": "Both 8/8 right; Gemma about 30% faster, 110s vs 176s with all four tabs at once."
+    },
+    {
+      "id": "muq7VdgxqRk",
+      "title": "HumanEval on a MacBook: 81.7% pass@1, Wi-Fi off",
+      "date": "2026-04-29",
+      "dur": "0:41",
+      "models": [
+        "Qwen3-Coder 30B-A3B"
+      ],
+      "result": "81.7% pass@1 on the full 164-problem HumanEval in 14 min, fully offline."
+    },
+    {
+      "id": "ychzIurJW34",
+      "title": "Qwen3-Coder 30B on a MacBook M5 Max: Local Coding Agent",
+      "date": "2026-04-29",
+      "dur": "0:26",
+      "models": [
+        "Qwen3-Coder 30B-A3B"
+      ],
+      "result": "81.7% HumanEval and 83.3% MBPP at about 55 tok/s, Wi-Fi off."
+    }
+  ]
+}

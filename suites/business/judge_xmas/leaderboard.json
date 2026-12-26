@@ -1,0 +1,382 @@
+{
+ "qwen4-r2": {
+  "final_pct": 91.63,
+  "taste_judge_avg": 7.1,
+  "jobs": {
+   "b2_inbox_40": {
+    "code": 0.9,
+    "final": 0.9
+   },
+   "b2_tracking_reconcile": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_reorder_3sup": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_ship_run": {
+    "code": 0.8181818181818182,
+    "final": 0.8181818181818182
+   },
+   "b2_wholesale_invoice": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_price_change": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_todo_changes": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_sms_delay": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_packing_table": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_dense_invoice": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_page_diff": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "w2_warranty_repeat": {
+    "code": 0.8571428571428571,
+    "judge": 5.0,
+    "final": 0.6071,
+    "why": [
+     "Has a warm, human voice and a clear routine, but it links the wire-science blog instead of the matching cleaning one, muddles the opening by implying the promised replacement went wrong, and edges toward blame by calling her routine the one that wears heaters out early before walking it back.",
+     "Warm, human voice with a clear one-line routine and a direct apology, but it links the wire-science blog instead of the cleaning one, wrongly implies the replacement never showed up, says the routine 'wears these out early', and never directly answers the junk question."
+    ]
+   },
+   "w2_product_page": {
+    "code": 1.0,
+    "judge": 7.0,
+    "final": 0.79,
+    "why": [
+     "Clear, concrete and scannable, with a useful rebuild-instead-of-retire angle, a specific meta and a complete feature list, though the warranty and shipping are repeated and lines like 'week after week' and 'long haul' are mild padding or stretch.",
+     "Clear, scannable and faithful to the facts, with a specific meta that covers the warranty and natural keyword use, though the closing repeats the shipping and warranty points and the voice is a bit plain."
+    ]
+   },
+   "w2_ad_set": {
+    "code": 1.0,
+    "judge": 8.0,
+    "final": 0.86,
+    "why": [
+     "It has the most natural small-brand voice and clearly separate angles, with 'Rebuild. Tune. Make it yours.' and 'Set it up once. Just use it.' speaking directly to their audiences, held back by a generic gift body and a slight clash between 'set it up once' and 'arrives ready to use'.",
+     "It has three distinct angles with punchy, human headlines and concrete rebuilder details (swap parts, airflow, draw), though the gift ad's body is thin and 'ready to use, no guesswork' is a slightly stock claim."
+    ]
+   },
+   "w2_hank_doug": {
+    "code": 1.0,
+    "judge": 7.5,
+    "final": 0.825,
+    "why": [
+     "Hank's 'They always jam the left funnel' neatly plants the reveal that he built the machine in 1979, the voices are distinct and the silent tarp-draping is a good closing beat, though Doug finding it under a dusty tarp yet claiming he built it strains logic and shot 8 slightly explains the joke.",
+     "Hank's early 'they always jam the left funnel' plants the reveal that he built the machine in 1979, the voices are sharply distinct and the silent tarp beat is a good button, though how Doug 'built' a machine that was already there is muddy and shot 8 slightly explains the joke."
+    ]
+   },
+   "w2_supplier_email": {
+    "code": 1.0,
+    "judge": 8.0,
+    "final": 0.86,
+    "why": [
+     "Has a clear early ask, ties the deposit to getting materials moving, and frames the forecast as a real benefit for Alice's production schedule, but it never states the current $9.00 price, 'close the gap' is a little vague, and it offers no fallback.",
+     "Clear early ask with the deposit and forecast tied to real benefits for Alice's materials and production schedule, but it never states the $9.00 quote, 'well past your MOQ' and 'close the gap' push slightly, and it ends on a loose 'let me know your thoughts' rather than a specific request."
+    ]
+   }
+  }
+ },
+ "q4-fp8-r2": {
+  "final_pct": 93.97,
+  "taste_judge_avg": 7.35,
+  "jobs": {
+   "b2_inbox_40": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_tracking_reconcile": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_reorder_3sup": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_ship_run": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_wholesale_invoice": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_price_change": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_todo_changes": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_sms_delay": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_packing_table": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_dense_invoice": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_page_diff": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "w2_warranty_repeat": {
+    "code": 1.0,
+    "judge": 7.75,
+    "final": 0.8425,
+    "why": [
+     "Disarms her quickly in a real shop-owner voice, confirms the replacement generously, explains why glowing red hurts the coil, gives a memorable routine and links the right blog, with small deductions for the awkward, slightly defensive 'with respect for the part' aside and only an indirect answer to 'is it junk'.",
+     "Strong, disarming opening with a generous replacement, the most vivid and memorable teaching of the fix, the right blog and real shop-owner voice, though 'harder on the coil than any residue' and 'I say that with respect for the part' come off slightly pointed and defensive, and the junk question is only answered indirectly."
+    ]
+   },
+   "w2_product_page": {
+    "code": 1.0,
+    "judge": 7.5,
+    "final": 0.825,
+    "why": [
+     "The most confident and natural voice, with a strong 'Made to Come Apart' section, a clean SEO title and a real closing line, held back by a slightly redundant opening heading, a meta that omits the warranty, and a mildly unsupported 'for years rather than seasons' claim.",
+     "Has the most confident, human voice, with a strong repair-not-replace angle and a good closing line for rebuilders and first-timers, but the meta omits the warranty and 'for years rather than seasons' slightly overreaches the given facts."
+    ]
+   },
+   "w2_ad_set": {
+    "code": 1.0,
+    "judge": 7.25,
+    "final": 0.8075,
+    "why": [
+     "Three distinct angles with strong audience-specific headlines such as 'Full coil control, every part stocked' and 'The gift they'll actually use', though the first-timer body repeats the brief, the gift body is thin, and 'every part stocked' is a risky promise.",
+     "The headlines are audience-specific and the rebuilder ad is concrete (coil control, airflow, genuine replacement parts), but the first-timer body leans on the brief's 'simple and reliable', the gift body is plain, and 'thru' and '= 10% off' read a bit clipped."
+    ]
+   },
+   "w2_hank_doug": {
+    "code": 0.875,
+    "judge": 5.75,
+    "final": 0.665,
+    "why": [
+     "It has the sharpest dry line ('a coffee grinder with an antenna'), distinct voices and vivid, filmable visuals, but the wall of nine identical machines is unplanted and illogical, and the sentimental last line is warm but only loosely connected to the reveal and not much of a laugh.",
+     "It has funny dry lines ('a coffee grinder with an antenna') and a strong visual in the wall of nine machines, but the reveal is barely planted, the logic is fuzzy, and the last line states a sentimental motive instead of landing a laugh."
+    ]
+   },
+   "w2_supplier_email": {
+    "code": 1.0,
+    "judge": 8.5,
+    "final": 0.895,
+    "why": [
+     "Puts 500 units, $8.20 and 15 days up front, acknowledges the gap from the current quote, uses the deposit, forecast and competing quote gracefully, and closes with an easy question ('what's your closest?'), though 'if this run goes well' slightly hedges the forecast and there is no concrete fallback.",
+     "Clear ask up front with all the numbers, a deposit framed as covering Alice's materials, the competing quote disclosed gracefully, and an easy-to-answer close inviting his closest offer, though 'I'll be straight with you' and 'if this run goes well' add slight pressure and there is no concrete fallback."
+    ]
+   }
+  }
+ },
+ "venus-r2": {
+  "final_pct": 85.03,
+  "taste_judge_avg": 5.2,
+  "jobs": {
+   "b2_inbox_40": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_tracking_reconcile": {
+    "code": 0.8,
+    "final": 0.8
+   },
+   "b2_reorder_3sup": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_ship_run": {
+    "code": 0.8181818181818182,
+    "final": 0.8181818181818182
+   },
+   "b2_wholesale_invoice": {
+    "code": 0.6666666666666666,
+    "final": 0.6666666666666666
+   },
+   "b2_price_change": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_todo_changes": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_sms_delay": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_packing_table": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_dense_invoice": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_page_diff": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "w2_warranty_repeat": {
+    "code": 1.0,
+    "judge": 6.75,
+    "final": 0.7725,
+    "why": [
+     "Confirms the free replacement right away, teaches the short burn-off, no-glow, no-brush routine clearly with the right blog and no blame, but it reads a bit stiff and repetitive, never really answers 'is it junk', and lacks a warm 'I've got you' feel.",
+     "Correct blog, replacement confirmed up front, blame-free and clear on burn-off only, no brush and set-it-and-forget-it, but it reads like a corporate manual, gives little reason why, and never really answers 'is it junk'."
+    ]
+   },
+   "w2_product_page": {
+    "code": 1.0,
+    "judge": 4.5,
+    "final": 0.615,
+    "why": [
+     "Accurate and within the rules, but the copy is stiff and corporate ('strong focus on maintainability', 'design centered on disassembly'), repeats the same few facts, and closes on filler with little feel for rebuilders or first-timers.",
+     "The title and meta are solid and specific, but the body is stiff and repetitive, restating maintainability and 'glass and SiC components' in corporate phrasing with little customer feel."
+    ]
+   },
+   "w2_ad_set": {
+    "code": 1.0,
+    "judge": 4.25,
+    "final": 0.5975,
+    "why": [
+     "The offer is clear, but the ads are templated and flat, all three headlines lean on the product name, and 'Holiday Gift for Core 2.0' reads as a gift for the device rather than for a person.",
+     "The offer and deadline are clear, but the copy is flat and mostly restates the brief, the ads share one template, and the headline 'Holiday Gift for Core 2.0' is awkward and reads as a gift for the device."
+    ]
+   },
+   "w2_hank_doug": {
+    "code": 1.0,
+    "judge": 3.5,
+    "final": 0.545,
+    "why": [
+     "Hank's early jab about the machine doing the arguing is a strong dry line, but the day-off label turn is confusing and unmotivated, Doug sounds flat rather than eager, and the later lines are muddled non sequiturs that never pay off the setup.",
+     "Hank gets one good dry line about the machine doing the arguing, but the day-off label turn is confusing and unmotivated, Doug sounds flat rather than fast and eager, and the final 'never invented: nothing' line is muddled and doesn't pay off the setup."
+    ]
+   },
+   "w2_supplier_email": {
+    "code": 1.0,
+    "judge": 7.0,
+    "final": 0.79,
+    "why": [
+     "Warm, with all the numbers and leverage used politely, but it is wordier, the ask sits mid-paragraph, and 'workable middle ground' plus an open-ended close softens the $8.20 and 15-day targets.",
+     "Warm and complete on the numbers with respectful use of the other quote, but it is wordier, restates the quote before getting to the ask, uses vague filler like 'build on our usual arrangement', and weakens its position by volunteering a 'middle ground'."
+    ]
+   }
+  }
+ },
+ "glimmer-r2": {
+  "final_pct": 82.04,
+  "taste_judge_avg": 5.4,
+  "jobs": {
+   "b2_inbox_40": {
+    "code": 0.95,
+    "final": 0.95
+   },
+   "b2_tracking_reconcile": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_reorder_3sup": {
+    "code": 0.1,
+    "final": 0.1
+   },
+   "b2_ship_run": {
+    "code": 0.9090909090909091,
+    "final": 0.9090909090909091
+   },
+   "b2_wholesale_invoice": {
+    "code": 0.7777777777777778,
+    "final": 0.7777777777777778
+   },
+   "b2_price_change": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_todo_changes": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "b2_sms_delay": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_packing_table": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_dense_invoice": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "v2_page_diff": {
+    "code": 1.0,
+    "final": 1.0
+   },
+   "w2_warranty_repeat": {
+    "code": 1.0,
+    "judge": 5.75,
+    "final": 0.7025,
+    "why": [
+     "Accurate, blame-free and linked to the right cleaning blog, but the tone is corporate ('Thank you for flagging this'), her frustration and the 'junk' question are barely acknowledged, and the fix is taught without saying why it matters.",
+     "Accurate, blame-free and links the right blog, but 'Thank you for flagging this' is corporate filler that underplays her frustration, the junk question goes unanswered, and the fix is stated blandly without explaining why glowing red or brushing matters."
+    ]
+   },
+   "w2_product_page": {
+    "code": 1.0,
+    "judge": 4.0,
+    "final": 0.58,
+    "why": [
+     "Follows the facts but reads as padded and robotic ('follows the modular layout', 'provides the full package information for this model'), leans on an unsupported 'modular' description, and its SEO title leaves out the key term 'ball vape'.",
+     "Padded with filler such as 'follows the modular layout' and 'provides the full package information for this model', it adds an unsupported 'modular' claim, and its SEO title wastes space on the domain instead of saying ball vape."
+    ]
+   },
+   "w2_ad_set": {
+    "code": 1.0,
+    "judge": 5.25,
+    "final": 0.6675,
+    "why": [
+     "Offer and deadline are complete and each ad names its audience, but the copy mostly parrots the brief ('for rebuilders', 'simple and reliable', 'makes a great pick') with the same closing sentence three times and little specific to the Core 2.0.",
+     "Each ad is correctly aimed and the offer is very clear, but all three share the same sentence skeleton, the wording parrots the brief ('simple and reliable'), and the gift ad's 'makes a great pick' is generic."
+    ]
+   },
+   "w2_hank_doug": {
+    "code": 1.0,
+    "judge": 4.5,
+    "final": 0.615,
+    "why": [
+     "The 'I built the first one in '89' turn is clear but barely planted and rests on a conveniently pocketed blueprint, several lines are generic or restate the action, and the patent closer lands softly rather than as a laugh.",
+     "The scene is clear and filmable with an eager Doug, but the 'I built the first one in '89' turn arrives with no plant beyond a convenient blueprint, Hank's lines are fairly generic, and the closing patent line is a soft beat rather than a laugh."
+    ]
+   },
+   "w2_supplier_email": {
+    "code": 1.0,
+    "judge": 7.5,
+    "final": 0.825,
+    "why": [
+     "Concise, clear and respectful, with the ask early and the deposit and forecast tied to the price gap, but the phrasing is generic, 'I was hoping' is a bit soft, and it offers no fallback or creative path to yes.",
+     "Concise, warm and polite with every key number and a simple closing request, but 'I was hoping we could' softens the ask, the current 25-day lead time isn't mentioned, and it offers no fallback or explanation of how the deposit helps Alice."
+    ]
+   }
+  }
+ }
+}
