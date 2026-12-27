@@ -39,3 +39,4 @@ winner, the loser is retired the same day with the reason.
 | 2026-12-09 | RadixArk/DaisyRose-27B (bf16) | vision LLM | 54 GB | Qwen4-35B-A3B (FP8 to MLX mxfp8) | Came 5th in the business race, 86.7 vs 94.3, and took about 7x as long (275 vs 39 min); see [suites/business](suites/business/) |
 | 2026-12-27 | seedvr2_ema_3b_fp16.safetensors | ComfyUI model | 7 GB | none | no tool loads it; last used 2026-11-25 (Matts-MacBook-Pro) |
 | 2026-12-27 | mouthfix | model | 2 GB | none | no tool loads it; last used 2026-11-12 (Matts-MacBook-Pro) |
+| 2026-12-27 | musetalkV15 | model | 3 GB | none | no tool loads it; last used 2026-11-06 (Matts-MacBook-Pro) |
